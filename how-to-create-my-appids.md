@@ -14,7 +14,7 @@ https://www.google.com/ncr
 ![](https://user-images.githubusercontent.com/55967504/77245837-a0df4800-6c5c-11ea-9ba9-1ee494ee6b92.png)
 
 点击取消/Cancel 就可以了，或者用国内的银行卡/信用卡，只要带VISA/Master标志的卡注册。  
-2020年4月1日起，所有appid都需要绑定卡，否则会被暂停服务。  
+2020年4月30日起，所有appid都需要绑定卡，否则会被暂停服务。  
 
 ## 设置AppID的App引擎 
 **注意**：如果图形界面始终无法正确显示，可以尝试使用云端 Shell 来完成设置，参考[旧版 Wiki](https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids/b7e7d1ea13f5d8c578fbe7b1a16240bc4494eb45)。
