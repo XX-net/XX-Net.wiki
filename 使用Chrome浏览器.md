@@ -41,20 +41,17 @@
 ![托盘右键菜单](https://cloud.githubusercontent.com/assets/6830787/10132436/07a149f8-6609-11e5-8e1b-1dbe9336b226.PNG)
 
 ## 方案二：安装和使用代理切换插件
-* 打开XX-Net/SwitchyOmega文件夹；打开浏览器的扩展程序页面 chrome://extensions 。把SwitchyOmega.crx文件拖放到浏览器扩展程序页面安装。如图
-![SwitchyOmega](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx0.JPG)
-![安装扩展程序](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx1.JPG)
-* 添加扩展程序
-![添加扩展程序](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx2.JPG)
-* 跳过教程
-![教程](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx3.JPG)
-* 导入bak文件
-![导入／导出](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx4.JPG)
-![从备份文件中恢复](https://github.com/yeahwu/recycle-bin/blob/master/xx5.JPG)
+* 打开XX-Net/SwitchyOmega文件夹，可以看到SwitchyOmega.crx文件；
+* 打开浏览器的扩展程序页面 chrome://extensions， 。
+![Enable-dev-mode](https://user-images.githubusercontent.com/10395528/81797144-67002480-94dc-11ea-909f-f0e370330401.png)
+* 把SwitchyOmega.crx文件拖放到浏览器扩展程序页面安装。
+* 点击“添加扩展程序”
+* 点“跳过教程”
+* 导入配置文件： 
 * 点击从备份文件中恢复后，找到XX-Net/SwitchyOmega/OmegaOptions.bak文件，点击打开
-![bak文件](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx5.5.JPG)
+
 * 点击情景模式中的 GAE-Proxy自动切换 ,跳过教程
-![教程](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/xx6.JPG)
+
 * 下拉点击“立即更新情景模式”
 ![更新情景模式](https://user-images.githubusercontent.com/31188782/31662044-7c88c902-b36f-11e7-890b-2e10dddadac1.png)
 
@@ -62,19 +59,11 @@
 ![切换代理](https://user-images.githubusercontent.com/31188782/31662260-33c95e42-b370-11e7-87b9-d9a6985cb1c9.png)
 * 到此，浏览器端设置代理也就完成了，还需最后一步，把XX-Net切换为“取消全局代理”，就可以畅游网络了。
 
-![取消全局代理](https://raw.githubusercontent.com/yeahwu/wu/master/pan8.jpg)
 
 # 手动导入证书（备选）
 * 正常情况下，Chrome的证书都是自动导入的。手动导入证书，只是非正常情况下才会用到，比如遇到“您打开的链接不是私密连接”，这个时候就需要手动导入证书了。
 * 点击浏览器 菜单-设置-下翻点击“显示高级设置”-点击“管理证书”
-![管理证书](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs0.JPG)
 * 选择“受信任的根证书颁发机构”这一栏，然后点击导入
-![导入证书](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs1.JPG)
-![下一步](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs2.JPG)
 * 点击浏览，然后定位到xx-net/data/gae_proxy文件夹，点击CA.crt文件，打开
-![浏览](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs3.JPG)
-![导入CA](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs4.JPG)
 * 将证书存放在“受信任的根证书颁发机构”，点击下一步，完成
-![存放](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs5.JPG)
-![完成](https://raw.githubusercontent.com/yeahwu/recycle-bin/master/zs6.JPG)
 * 到此手动导入证书也就完成了。
