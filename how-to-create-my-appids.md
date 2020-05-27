@@ -35,8 +35,16 @@ https://www.google.com/ncr
 ![https://raw.githubusercontent.com/Alvin9999/PAC/master/appid6.png](https://user-images.githubusercontent.com/31188782/31576639-79cd52a4-b131-11e7-94c3-b2620103c79b.png)
 ## 部署服务端 
 ### XX-net更新不需要重新部署服务端，除非XX-Net升级说明中提到“升级服务端功能代码”
-2020年5月1日起，只能使用gcloud部署服务端，XX-Net客户端不再提供部署功能。
-本地安装[Google Cloud SDK](https://cloud.google.com/sdk/)手动部署，参考 [[gcloud app deploy]] 
+1. 打开XX-Net的设置页，切换到`部署服务端`http://127.0.0.1:8085/?module=gae_proxy&menu=deploy
+2. 输入AppID后，点击打开Show Debug Log
+
+    左击`开始部署`，会弹出授权窗口 （如果点击按钮部署不成功，请[参考脚本部署](https://github.com/XX-net/XX-Net/tree/master/code/default/gae_proxy/server)）
+![3-Deploy.png](https://cloud.githubusercontent.com/assets/5118705/19356731/61e3b1ca-91a1-11e6-85b3-c4e034d99d65.png)
+3. 左击`Allow`，然后就会进行服务端的部署  
+![4-RequestForPermission.png](https://cloud.githubusercontent.com/assets/5118705/19356129/501fa69e-919f-11e6-9b7a-549e4a0151de.png)
+4. 等待成功部署（根据网络情况和appid数量时间不定），日志会显示部署过程
+![3-Deploy.png](https://cloud.githubusercontent.com/assets/5118705/19356731/61e3b1ca-91a1-11e6-85b3-c4e034d99d65.png)
+
 
 ## 配置AppID
 1. 部署完成后，切换到`配置`，输入部署好的AppID后左击`保存`  
@@ -60,4 +68,5 @@ GoAgent 服务端已经在 xxxxxxx 升级到 3.3.1 版本, 请更新您的客户
 1. AppID的数量只影响流量，不影响速度
 1. AppID的名称中切勿带有个人信息，因为使用GAE代理时目标网站可以看到你的AppID
 1. 若部署过程中始终无法弹出窗口 , 建议[使用ss部署服务端](https://github.com/jzp820927/Deploy_XXNET_Server)
+1. 若部署一直失败，可以本地安装[Google Cloud SDK](https://cloud.google.com/sdk/)手动部署，参考[gcloud app deploy](https://cloud.google.com/sdk/gcloud/reference/app/deploy)，需要全局代理工具(如SS,OVPN)
 1. AppID 可以被删除，确认删除后需停止访问和使用该 AppID，一段时间后（通常是一周）此 AppID 就会真正被删除并空出其占用的数量。
