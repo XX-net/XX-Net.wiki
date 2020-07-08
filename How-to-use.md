@@ -97,6 +97,17 @@
   - 安装证书：
        `sudo cp -r CA.crt /etc/ipsec.d/cacerts/`
 
+## proxychains让命令行使用x-tunnel代理  
+  - 安装 proxychains  
+      `sudo apt install proxychains`  
+
+  - 配置 proxychains  
+      `sudo vi /etc/proxychains.conf`  
+      `socks5 127.0.0.1 1080`  
+  - 使用   
+      `proxychains git clone ...`  
+
+
 # 其他平台
 ## 路由器
   1. OpenWrt
