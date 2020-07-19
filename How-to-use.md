@@ -41,7 +41,7 @@
 * 命令行启动方式：./start
 * 推荐[[使用Chrome|使用Chrome浏览器]]和[[SwitchyOmega扩展|安装和使用-SwitchyOmega]]
 * 部分版本可能需要手动升级python。命令为：brew upgrade
-* 4.x.x 版本后需要Python 3.5+，请下载按照python 3.8+
+* 4.x.x 版本后需要Python 3.5+，请下载按装python 3.8+
   https://www.python.org/downloads/mac-osx/
 
 # Linux系统
