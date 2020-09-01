@@ -3,14 +3,16 @@
 如果启动有问题，就无法看状态页和日志，无法分析问题，怎么办？  
 这里给出分析问题的途径：start.bat/start.sh  
 
-### Windows系统  
-  * 方法1 双击 start.bat  
-  * 方法2 打开cmd运行（XX-Net路径为D:\Tools\XX-Net）
-
-      > "D:\Tools\XX-Net\code\default\python27\1.0\python.exe"  "D:\Tools\XX-Net\code\default\launcher\start.py"
-
-     或者
-     > "D:\Tools\XX-Net\code\default\python27\1.0\pythonw.exe"  "D:\Tools\XX-Net\code\default\launcher\start.py"
+### Windows系统      
+  按Win键+R, 输入cmd, 打开cmd 命令行窗口  
+  （假设XX-Net路径为D:\Tools\XX-Net）  
+  切换到XX-Net目录:  
+  D: (按回车)  
+  cd \Tools\XX-Net\ (按回车)  
+ 
+  执行启动命令：  
+  python3.8.2\python.exe code\default\launcher\start.py  
+  可以看到有日志输出，看问题出在什么地方，无法解决可以把日志贴到Issues区反馈寻求帮助。
 
 ### Mac和Linux平台  
   1. 打开命令行终端窗口  
