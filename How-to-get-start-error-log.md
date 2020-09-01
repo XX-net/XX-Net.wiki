@@ -7,11 +7,11 @@
   按Win键+R, 输入cmd, 打开cmd 命令行窗口  
   （假设XX-Net路径为D:\Tools\XX-Net）  
   切换到XX-Net目录:  
-  D: (按回车)  
-  cd \Tools\XX-Net\ (按回车)  
+  `D: `(按回车)  
+  `cd \Tools\XX-Net\` (按回车)  
  
   执行启动命令：  
-  python3.8.2\python.exe code\default\launcher\start.py  
+  `python3.8.2\python.exe code\default\launcher\start.py`  
   可以看到有日志输出，看问题出在什么地方，无法解决可以把日志贴到Issues区反馈寻求帮助。
 
 ### Mac和Linux平台  
