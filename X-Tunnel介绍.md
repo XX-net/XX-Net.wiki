@@ -1,6 +1,6 @@
 #### 原理
-HTTP隧道，实现socks5代理服务。  
-目前以来cloudflare作为前端，不再依赖GAE。  
+聚合多种HTTP代理，实现稳定高速的socks5代理服务。  
+目前以来GAE, cloudflare和自建的服务器作为前端。  
 
 #### 优点：
 + 不怕服务器ip被封
@@ -13,8 +13,8 @@ HTTP隧道，实现socks5代理服务。
 
 #### 匿名性
 + 两跳
-  第一跳是cloudflare，难以在一个点上追踪ip  
-+ 通讯过程拆分、合并  
+  第一跳是cloudflare等前端代理，难以在一个点上追踪ip  
++ 通讯过程拆分、合并，消除数据指纹  
   到一个目标主机的通讯，会分解成多个ip的通讯  
   多条链路通讯，会混在多个链路中  
   因此难以通过对单个连接的传输指纹分析通讯的内容  
@@ -23,7 +23,7 @@ HTTP隧道，实现socks5代理服务。
   和普通的上网类似  
 
 #### 数据传输过程
-客户端的 socks5 请求，封装成 http 协议数据，通过 cloudflare 转发到 x_tunnel 服务器，然后 x_tunnel 服务器还原 socks5 协议，连接目标网站，然后再把目标网站数据封装成 http 协议数据，通过 cloudflare 传回客户端，再还原成 socks5 协议，返回给PC机，可以解决 SS 的直连模式造成的服务器IP被封问题。
+客户端的 socks5 请求，封装成 http 协议数据，通过 cloudflare等代理 转发到 x_tunnel 服务器，然后 x_tunnel 服务器还原为 socks5 请求，连接目标网站，然后再把目标网站数据封装成 http 协议数据，通过 cloudflare 传回客户端，再还原成 socks5 协议，返回给PC机，可以解决 SS 的直连模式造成的服务器IP被封问题。
 
 结构图如下：
 ![Xtunnel_GAE结构图](https://cloud.githubusercontent.com/assets/13867479/13545797/b4a18032-e2d2-11e5-8b30-a26e76d7dbce.JPG)
