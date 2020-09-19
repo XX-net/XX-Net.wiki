@@ -41,19 +41,14 @@
 * [指定服务器](X-Tunnel-use-special-server)
 * [[修改监听端口|X_tunnel-Config-file]]
 
-### 如何获得流量：
-1. 每捐赠1个appid，奖励10G流量/2年
-
-    https://github.com/XX-net/XX-Net/wiki/DonateAppid
-
-    捐赠后给xxnet.dev@gmail.com发邮件，告知appid和你的x_tunnel account
-
-2. 购买套餐：   
+### 如何获得流量：  
+1. 购买套餐：   
   
     |套餐| 价格|最高流量|
     |-----|-----|---|
     |季度 |$4.5  | 300G |
     |年度 |$15   | 1200G|
+    |2年 |$28   | 2400G|
 
    条件允许的，请购买流量，以支持项目发展。  
    最高流量只是一个上限，保证大家足够用，套餐以有限时间为主。  
@@ -63,7 +58,7 @@
    安全原因，目前不支持支付宝、微信支付。  
 
 
-3. 参与项目的贡献，可在dev留x_tunnel account  
+2. 参与项目的贡献，可在dev留x_tunnel account  
 
-4. 推广X-Tunnel  
+3. 推广X-Tunnel  
   https://github.com/XX-net/XX-Net/wiki/X-Tunnel-%E6%8E%A8%E5%B9%BF%E8%AE%A1%E5%88%92
