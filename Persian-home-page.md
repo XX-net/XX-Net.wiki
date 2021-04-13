@@ -1,25 +1,21 @@
-XX-Net
+<div dir="rtl">
+
+اکس‌اکس-نت
 ========
-Anti-censorship tools ابزار برضد سانسور
+ابزار ضد سانسور شامل:
+* گای-پروکسی
+* اکس-تانل
 
-A firewall circumvention toolkit یک ابزار دورزدن فایروال
-
-A Reborn GoAgent نسل جدیداز نرم افزار ضدفایروال گوایجنت
-
-Features ویژگی‌ها
+پلتفرم‌های پشتیبانی شده
 ==========
-* A stable, easy to use and fast proxy based on GAE 
- (Google App Engineپایدار، ساده و سریع بر پایه پروکسی در)
-* Friendly web UI سازگار با همه صفحات اینترنتی
+* ویندوز‌ اکس‌پی
 
-Supported platforms سیستم‌عامل‌های پشتیبانی شده
-================
-* XP, tcpip.sys patch needed, like tcp-z (https://github.com/yeahwu/wu/raw/master/WindowsXP-TCPIP-concurrency-count-patch.rar). Increase the count to 2048 and restart your PC. سازگار با سیست عامل های مختلف ویندوز، لینوکس و مک. توجه: تی سی پی ای پی در ویندوز ایکس پی بایستی به 2048 افزایش یابد و کامپیوتر را مجددا روشن کنید
-* Win7/8/10  
-* Linux  
-* Mac
+توجه‌:تی‌سی‌پی‌ آیپی باید در ویندوز اکس‌پی به ۲۰۴۸ تغییر یابد و کامپیوتر دوباره‌ راه‌اندازی شود.
+* ویندوز ۷/۸/۱۰
+* گنو/لینوکس
+* مک
 
-## Links آدرس های ارتباطی
+## آدرس‌های ارتباطی
 |   |   |
 | --------   | :----  |
 |برای دانلود: |https://github.com/XX-net/XX-Net/releases|
@@ -28,11 +24,11 @@ Supported platforms سیستم‌عامل‌های پشتیبانی شده
 |بحث و گفتگو:|https://groups.google.com/forum/#!forum/xx-net|
 |ای میل:   |xxnet.dev at gmail.com|
 
-برای همکاری با برنامه به آدرس زیر مراجعه کنید
+نحوه مشارکت
 ====================
 https://github.com/XX-net/XX-Net/wiki/How-to-contribute
 
-سپاسگزاری از 
+با تشکر از
 =========
 * Google App Engine
 * GoAgent
@@ -40,29 +36,27 @@ https://github.com/XX-net/XX-Net/wiki/How-to-contribute
 * goagentfindip
 * checkgoogleip
 
-XX-Net پروژه‌های یکپارچه و سازگاری
+پروژه‌‌‌های یکپارچه اکس‌اکس-نت
 ============================
-* ChromeGAE  
+* کروم‌گای  
   http://www.ccav1.com/chromegae  
-  An automatic comobo of Google Chrome browser and XX-Net  ترکیب اتوماتیک جستجوگر گووگل کروم و ایکس ایکس نت
+ترکیب اتوماتیک جستجوگر گووگل کروم و ایکس‌ایکس-نت
   
   Maintainer：Yanu  
  
-* XX-Net-integrated Firefox  ایکس ایکس نت سازگار با فایرفاکس 
-
+* ایکس ایکس نت یک‌پارچه با فایرفاکس  
   https://github.com/yeahwu/firefox-xx  
 
 * plusburg  
   https://github.com/Plusburg/Plusburg  
-  XX-Net-integrated bootable CD image  سی دی قابل بووت شدن ایکس ایکس نت یکپارچه
+سی دی قابل بووت شدن ایکس‌ایکس-نت یکپارچه
+
 * appifed-xx-net  
   https://github.com/binarydist/appified-xx-net  
-  A standard Mac app on Mac OS X  سیستم استاندارد برای مک 
+نرم‌افزار استاندارد برای مک 
  
-* ComodoDragonPortable: 
-جستجو گر کومودو دراگون بدون نیاز به نصب و قابل انتقال
-https://github.com/mikedchavez1010/ComodoDragonPortable  
-  A customized portable browser for XX-Net & Lantern
-یک جستجوگر قابل انتقال - بدونه نیاز به نصب _برای ایکس ایکس نت  
-  Windows-only, focusing on security
-فقط با قابلیت کار با سیستم عامل ویندوز - تمهیدات امنیتی باید مد نظر قرار گیرد
+* ComodoDragonPortable:  
+  https://github.com/mikedchavez1010/ComodoDragonPortable  
+یک جستجوگر قابل انتقال - بدونه نیاز به نصب برای ایکس ایکس نت  
+فقط‌ برای ویندوز و با تمرکز روی امنیت.
+</div>
