@@ -1,0 +1,2 @@
+[hosts]
+.youtube.com = gae
