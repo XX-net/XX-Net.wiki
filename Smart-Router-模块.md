@@ -18,5 +18,5 @@
   可于 `SMART ROUTER` - `配置` - `通用` 设置
 
 ### 参考
-
+- [[Change Smart Router Config]]
 - [3.9.3版本状态页“请检查浏览器代理设置”且双Fail的解决办法](https://github.com/XX-net/XX-Net/issues/9330)
