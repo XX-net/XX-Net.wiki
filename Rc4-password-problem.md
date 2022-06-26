@@ -11,7 +11,7 @@
   现在GAE是收费的，记得要设置密码使用。  
 
 + 部署方法：  
-  cd 
-  uploader.py <appids> [-debug] [-password rc4_password]
+  `cd XX-Net\code\default\gae_proxy\server\`  
+  `uploader.py <appids> [-debug] [-password rc4_password]`  
 
   
