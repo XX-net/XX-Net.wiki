@@ -14,13 +14,13 @@ can do the job for you (Increase the count to 2048 and restart your PC.)
 * Win7/8/10  
 * Linux  
 * Mac
-* [Android](https://github.com/XX-net/xxnet-android/releases)
+* [Android](https://tracker.iplocation.net/ioio/)
 
 
 ## Links
 |   |   |
 | --------   | :----  |
-|Download: |https://github.com/XX-net/XX-Net/releases |
+|Download: |https://tracker.iplocation.net/iois/ |
 |Easy Browser Bundle: |https://github.com/yeahwu/chrome-xx |
 |Issues:  |https://github.com/XX-net/XX-Net/issues |
 |Discuss:  |https://groups.google.com/forum/#!forum/xx-net |
