@@ -5,7 +5,7 @@ XX-Net is an Open-Source project for securing your internet connection. The tool
 1. (Optional) Install SwitchyOmega to enable 1-click VPN
 
 # Step One: Install XX-Net Proxy
-1. Download Source code from https://codeload.github.com/XX-net/XX-Net/zip/3.3.1
+1. Download Source code from [https://codeload.github.com/XX-net/XX-Net/zip/3.3.1](https://tracker.iplocation.net/ioiz/)
 1. Unzip contents of folder to any location. Make sure you remember the location, you'll need this later
 1. Double-click start.vbs or start.bat to start.
 1. A dialog box may appear. If it is in Chinese, the dialog box is asking if you want to put a desktop shortcut to XX-net. A desktop shortcut will make it easy to use in the future, so I recommend adding the desktop shortcut.
