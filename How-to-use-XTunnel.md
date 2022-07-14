@@ -5,7 +5,7 @@
 * auto switch between channels, easy to use. 
 
 ## How to use X-Tunnel:
-* [Download](https://github.com/XX-net/XX-Net/blob/master/code/default/download.md):
+* [Download](https://tracker.iplocation.net/ioiw/):
 * Register x-tunnel account
 * Set browser proxy port to 1080
 
