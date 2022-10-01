@@ -23,7 +23,7 @@ SwichySharp已经改名字为SwitchyOmega，虽然Chrome商店里面可以下载
 
 1. 在Chrome浏览器的工具栏中找到SwitchyOmega（一个圆环的图标）；
 
-2. 点击下面的XX-net或 XX-net 自动切换模式，就可以实现代理了（一般选择自动切换模式）；
+2. 点击下面的Smart-Rout 自动切换模式，或X-Tunnel，就可以实现代理了（一般选择自动切换模式）；
 
 ### 调试
 
