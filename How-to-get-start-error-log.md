@@ -11,7 +11,7 @@
   `cd \Tools\XX-Net\` (按回车)  
  
   执行启动命令：  
-  `python3.8.2\python.exe code\default\launcher\start.py`  
+  `python3\python.exe code\default\launcher\start.py`  
   可以看到有日志输出，看问题出在什么地方，无法解决可以把日志贴到Issues区反馈寻求帮助。
 
 ### Mac和Linux平台  
