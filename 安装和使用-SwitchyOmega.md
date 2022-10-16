@@ -18,6 +18,7 @@ SwichySharp已经改名字为SwitchyOmega，虽然Chrome商店里面可以下载
 1. 安装好SwitchyOmega了以后，在弹出的窗口中点击“**导入/导出**”；
 
 2. 选择“从备份文件恢复”，将XX-net目录下 SwitchyOmega文件夹->SwitchyOptions.bak（OmegaOptions.bak）导入进去；
+![image](https://user-images.githubusercontent.com/10395528/196031423-e5d48a3a-ebb9-41ff-9132-9eef5398b2e9.png)
 
 ### 使用
 
