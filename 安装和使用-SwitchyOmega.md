@@ -34,6 +34,6 @@ Q：SwitchyOmega显示很多资源未加载？
 
 A：有可能需要等一会，如果等待1分钟左右还没有反映，说明XX-net没有正常工作。
 
-Q：XX-net与XX-net自动切换模式有什么区别？
+Q：X-Tunnel与X-Tunnel自动切换模式 有什么区别？
 
-A：如果设置为XX-net，表示全局代理，浏览器的所有的数据都通过XX-net传输；XX-net自动切换模式只会将在pac黑名单中的域名通过XX-net传输，其他流量自动选择直接连接
+A：如果设置为X-Tunnel，表示全局代理，浏览器的所有的数据都通过X-Tunnel传输；X-Tunnel自动切换模式只会将在PAC黑名单中的域名通过X-Tunnel传输，其他流量自动选择直接连接
