@@ -15,37 +15,6 @@
 
 打开命令提示符CMD，执行 `gcloud init` ，然后你会被要求登录、输入一大堆东西，包括项目名称、默认区域、用户体验改进计划……。区域默认7（us-central1便宜），当然你也可以试试47（香港），没有什么影响。一切随你，看着办就OK。
 
-- 4.配置yaml文件
-
-找到`XX-Net\code\default\gae_proxy\server\gae`，新建文本文档，命名为`app.yaml`，输入一下内容保存（不建议用记事本，可能会出一些莫名其妙的错误）
-```
-runtime: python27
-env: standard
-threadsafe: true
-
-handlers:
-- url: /_gh/.*
-  script: gae.application
-  secure: optional
-
-- url: /2
-  script: wsgi.gae_application
-  secure: optional
-
-- url: /favicon.ico
-  script: gae.application
-  secure: optional
-
-- url: /.*
-  script: legacy.application
-  secure: optional
-
-libraries:
-- name: pycrypto
-  version: "latest"
-
-```
-
 - 5.开始上传
 
 回到命令提示符，输入`gcloud app deploy` ，打一个空格，然后把刚刚创建的yaml文件拖进去。看，是不是文件名带目录都进去了？
