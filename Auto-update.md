@@ -27,10 +27,12 @@
 # 如何设置
 
 * 启动XX-Net后，打开http://127.0.0.1:8085/?module=launcher&menu=config
-![升级管理](https://cloud.githubusercontent.com/assets/6830787/8200348/44002270-14f6-11e5-8bd9-62d27af83773.PNG)
-
-* 单击“升级管理”，“自动升级到”选项会出现
+* 单击“系统”-> “版本”，“自动升级到”选项会出现
 ![设置升级选项](https://user-images.githubusercontent.com/16555025/39974527-07df3f5a-575c-11e8-9088-68df4ea210e7.png)
 
 * 在下拉菜单中进行选择，窗口上方会出现“设置已成功保存.”字样，设置完成。
-![设置成功保存](https://cloud.githubusercontent.com/assets/6830787/8200383/da77c618-14f6-11e5-8b2a-4fb9385d3437.PNG)
+![system-version](https://user-images.githubusercontent.com/19918787/209239868-9a72aa1e-100d-48ab-8b67-e3f55698bd3e.png)
+
+# 升级兼容性：  
+当大版本号出现升级时，需要重新下载客户端，不支持应用内升级。  
+比如当前版本是 4.12.1，如果新版是5.0.5，那么需要重新下载客户端重新解压。  
