@@ -1,22 +1,25 @@
-### 特性
+## 1. 智能路由模块功能：
+ 智能路由模块负责判断是否走代理，基本不需要设置即可使用，并达到最佳效果。  
+ 当然你也可以自定义规则。
 
-- 墙内/墙外**自动切换**
+- 自动识别 墙内/墙外网站
 - 实现在本地的DNS服务，通过在服务器上远程解析DNS，**避免DNS污染**
-- 支持解析IPv4/IPv6
-- **无需**特别设定DNS，模块开启后会自动绑定当前DNS地址
+- 自动尝试直连，失败再通过代理，并且记住最佳连接方式，提高下次连接的速度。
+- 内置DNS解析服务，可为其他设备提供DNS解析
+- 可以指定某些网站通过代理或不通过代理
+- 可以开启广告过滤功能，可自定义需要过滤的ip或域名  
+- 支持 http/socks4/socks5/Linux RED 协议  
+![smartrouter_config](https://user-images.githubusercontent.com/19918787/209241520-7efdecd5-7675-41a5-acb4-a9ebb586381a.png)
 
-### 使用
+## 2. 使用
 
-- 在 `系统` - `配置` - `模块管理` 中启用 `Smart Router` 模块
+- 代理监听于 8086  端口  
+  DNS 端口默认开启在 53上，如果权限限制，会开启在8053上。  
 
-- 模块监听于**SOCKS5@127.0.0.1:8086**
-
-- 配置SwitchyOmega或相应的代理设置
+- 配置SwitchyOmega或相应的代理设置使用8086端口
 
 - 模块会优先尝试直连目标服务器，再尝试使用GAEProxy，最后再尝试X-Tunnel
 
-  可于 `SMART ROUTER` - `配置` - `通用` 设置
 
 ### 参考
-- [[Change Smart Router Config]]
-- [3.9.3版本状态页“请检查浏览器代理设置”且双Fail的解决办法](https://github.com/XX-net/XX-Net/issues/9330)
+  [手动修改监听端口](https://github.com/XX-net/XX-Net/wiki/Change-Smart-Router-Config)
