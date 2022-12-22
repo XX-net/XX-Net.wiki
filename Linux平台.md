@@ -1,0 +1,35 @@
+## 1. 下载
+ 登陆 https://xx-net.com 
+ 进入下载页面，选择下载Linux版  
+![Screenshot(1)](https://user-images.githubusercontent.com/19918787/209234133-e37710f2-4cd2-4776-ad93-a251e14b6ee2.png)
+
+
+## 2. 解压
+  命令行：  
+`unzip XX-Net-linux-5.0.3.zip`  
+
+## 3. 启动
+`cd XX-Net`  
+`./start`
+
+
+## 4. 登陆  
+ 输入用户名、密码登陆  
+![Screenshot](https://user-images.githubusercontent.com/19918787/209077773-60685fc0-8d8b-4f84-a086-f5c6c7a61418.png)
+
+## 5. Firefox 设置代理插件
+  [[Firefox 设置代理插件]]
+
+## 6. 使用Chrome浏览器插件切换代理
+  [[安装和使用-SwitchyOmega]]
+
+## 7. 其他代理工具
+- tsocks  
+  优点：支持ipv6  
+  缺点：不代理域名解析请求
+- proxychains  
+  优点：可以代理域名解析  
+  缺点：不支持ipv6  
+
+一般情况下用proxychains就好了，需要ipv6时再使用tsocks
+
