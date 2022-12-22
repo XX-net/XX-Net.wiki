@@ -51,4 +51,4 @@ XX-Net运行后，会在右下角出现一个图标。
 + 安装windows6.1-kb2533623-x64补丁，或者安装UpdatePack7R2
 
 ## 7. 使用Chrome浏览器插件切换代理
-  [[使用Chrome浏览器]]
+  [[安装和使用-SwitchyOmega]]
