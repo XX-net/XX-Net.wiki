@@ -10,7 +10,15 @@
   双击 start.vbs 启动  
 ![WINFILE](https://user-images.githubusercontent.com/19918787/209076967-aeb6892e-501d-4ed3-8617-0d0f2460d6ac.png)
 
+* 如果弹出管理员权限请求（用户账户控制），请允许。
+
+![管理员权限请求](https://cloud.githubusercontent.com/assets/6830787/10132435/079df852-6609-11e5-824d-06c8c4bb929b.PNG)
+
+* 首次运行可能会弹出防火墙警告，请允许访问。
+
+![防火墙警告](https://cloud.githubusercontent.com/assets/6830787/10131885/feb9afa4-6605-11e5-82c5-b2f15eb2ebd2.PNG)
 ## 4. 登陆  
+ 输入用户名、密码登陆  
 ![Screenshot](https://user-images.githubusercontent.com/19918787/209077773-60685fc0-8d8b-4f84-a086-f5c6c7a61418.png)
 
 
