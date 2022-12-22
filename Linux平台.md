@@ -33,3 +33,4 @@
 
 一般情况下用proxychains就好了，需要ipv6时再使用tsocks
 
+## 8. [[在Linux下如何将XX-Net作为后台服务启动]]
