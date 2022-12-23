@@ -3,10 +3,8 @@
 1. 由于封锁严重，软件自带IP已经被封杀殆尽。因此需要**数分钟到数小时的初始化IP扫描**，方能正常运行。   
    如果有原生ipv6 链接会比较稳定。  
 
-# 使用方法
-=======
-注意：    
-2. 公共appid已经全部失效, 需要[[部署自己的appid|how to create my appids]]
+# 注意：    
+1. 公共appid已经失效, 需要[[部署自己的appid|how to create my appids]]
 2. 目前appid需要绑定银行卡才能使用，官方系统不再限制流量，一旦跑超流量，会扣钱，有用户被扣1百多美金，大家使用需要小心。
 3. 之前部署好的，需要使用gcloud重新部署，新的服务端代码已经包含流量控制算法，一般不会跑超，但是还是要多留意。
 
@@ -27,7 +25,7 @@
 # Windows系统
   1. 以管理员身份运行start.bat。
     - Win7/8/10：将提示请求管理员权限（出于[[安装CA证书|GoAgent Import CA]]的需要）。请点击同意。
-  2. 启动完毕后，将弹出浏览器，访问 http://localhost:8085/ （[[配置页面简介]]）
+  2. 启动完毕后，将弹出浏览器，访问 http://localhost:8085/
   3. 右下角将出现托盘图标：点击可弹出上述的XX-Net配置页面, 右键可显示[[常用功能菜单|托盘右键菜单]]。
   4. 第一次启动, 会提示在桌面建立快捷方式,可根据自己需要选择。
   - 推荐[[使用Chrome浏览器]], [[安装SwichyOmega|安装和使用-SwitchyOmega]], 可在XX-Net目录中的SwitchyOmega文件夹下找到插件和配置文件。
@@ -105,17 +103,7 @@
       `proxychains git clone ...`  
 
 
-# 其他平台
-## 路由器
-  1. OpenWrt
-     - [[在OpenWrt LEDE中里运行XX Net（2018.3.14 更新）]]<br>
-  2. 梅林固件
-     - [[在有USB接口的梅林固件路由器上安装XX-Net-（懒人脚本）]]<br>
-  3. 树莓派
-     - 使用ArchLinuxArm, armv7h架构的, 见上[关于-ArchLinux](https://github.com/XX-net/XX-Net/wiki/How-to-use#关于-archlinux)
-
 ## Android
-  - [[Android技术设计]]
   - [安卓版使用说明](https://github.com/XX-net/XX-Net/wiki/%E5%AE%89%E5%8D%93%E7%89%88)
   - FireFox安卓版设置：
     1. Firefox安卓浏览器本身支持安装证书，可以不用安装在手机上。
@@ -123,11 +111,6 @@
     3. 如果不使用代理插件,可在地址栏输入 about:config ,搜索 proxy.type 将5改成1 ,然后搜索 proxy.http ，在上面横线填上 127.0.0.1 下面横线填上 8087
 
 <img src="https://cloud.githubusercontent.com/assets/14154547/23933979/12088db6-097d-11e7-8020-1ebaed563650.png" alt="GitHub" title="GitHub,Social Coding" width="303.75" height="540" /> <img src="https://user-images.githubusercontent.com/23282821/29607899-31211a02-8825-11e7-8799-5e710fc98b71.png" alt="GitHub" title="GitHub,Social Coding" width="303.75" height="540" />
-
-# 附录
-## 关于服务端
-  - 服务端兼容 GoAgent 3.1.x/3.2.x的客户端
-  - 虽然系统内置了公共appid, 还是建议[[部署自己的appid|how to create my appids]]。
 
 ## 异常处理
 如果出现异常，请翻阅[[故障速查手册]]，查看常见问题和解决方法。    
