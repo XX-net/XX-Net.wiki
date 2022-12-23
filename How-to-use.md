@@ -1,17 +1,24 @@
-使用方法
+# 概述
+1. GAE 是Google AppEngine 的缩写，每个Google账户可以注册3个免费的appid,每个appid每天有1G免费流量。 
+1. 由于封锁严重，软件自带IP已经被封杀殆尽。因此需要**数分钟到数小时的初始化IP扫描**，方能正常运行。   
+   如果有原生ipv6 链接会比较稳定。  
+
+# 使用方法
 =======
 注意：    
-1. 由于封锁严重，软件自带IP已经被封杀殆尽。因此需要**数分钟到数小时的初始化IP扫描**，方能正常运行。    
-2. 虽然系统内置了公共appid, 还是建议[[部署自己的appid|how to create my appids]]，公共appid限制看视频。需要注意的是，只有当你能访问Google之后，才能部署自己的APPID。    
+2. 公共appid已经全部失效, 需要[[部署自己的appid|how to create my appids]]
+2. 目前appid需要绑定银行卡才能使用，官方系统不再限制流量，一旦跑超流量，会扣钱，有用户被扣1百多美金，大家使用需要小心。
+3. 之前部署好的，需要使用gcloud重新部署，新的服务端代码已经包含流量控制算法，一般不会跑超，但是还是要多留意。
 
-# 概述
 
-总体来说，使用XX-Net科学上网，大致需要如下步骤：    
-1. **[[获取XX-Net|https://github.com/XX-net/XX-Net/blob/master/code/default/download.md]]**    
-2. **设置和初始化**：安装、设置完成后，如果无法翻墙，则需要等待后台程序扫描IP（10分钟到数小时）。    
+# 使用步骤：    
+1. **[[下载客户端|https://github.com/XX-net/XX-Net/releases]]**    
+1. [[启用GAE模块]]
 3. [可选]**[[创建和使用自己的appid|how to create my appids]]**    
+2. **设置和初始化**：安装、设置完成后，如果无法翻墙，则需要等待后台程序扫描IP（10分钟到数小时）。  
 4. **[[设置代理]]**    
 5. [强烈建议]**获取和配置可靠的浏览器**（[[Firefox火狐浏览器|使用Firefox浏览器]]，或[[Chrome谷歌浏览器|使用Chrome浏览器]]），并使用[[代理切换插件|安装和使用-SwitchyOmega]]。
+6. 导入证书
 
 
 下面分别介绍各个操作系统平台下的使用方法：
@@ -35,32 +42,22 @@
 
 # Mac系统
   1. 双击 start 启动
-  2. 证书将被自动导入，如果还有提示非安全连接，请手动导入data/gae_proxy/CA.crt证书
+  2. 证书将被自动导入，如果还有提示非安全连接，请手动导入data/gae_proxy/CA.crt 证书
 
 注：
 * 命令行启动方式：./start
 * 推荐[[使用Chrome|使用Chrome浏览器]]和[[SwitchyOmega扩展|安装和使用-SwitchyOmega]]
 * 部分版本可能需要手动升级python。命令为：brew upgrade
-* 4.x.x 版本后需要Python 3.5+，请下载按装python 3.8+
-  https://www.python.org/downloads/mac-osx/
 
 # Linux系统
   - 执行 ./start 启动
 
   - 自动导入证书，需安装 libnss3-tools 包  
  `sudo apt-get install libnss3-tools`
-  - 没有安装PyGtk的，需要先安装gtk：
- `sudo apt-get install python-gtk2`
   - 配置http代理 localhost 8087, 勾选全部协议使用这个代理。   
   如Firefox，如果管理页面弹不出，请在地址栏输入127.0.0.1:8085，注意和代理端口的区别：   
 ![](https://github.com/sonichy/CMDU/blob/master/Firefox%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE.png)   
     推荐Chrome + SwitchyOmega
-  - ubuntu 下，可能需要安装  
-     `sudo apt-get install python-openssl`  
-     `sudo apt-get install libffi-dev`  
-     `sudo apt-get install python-gtk2`   
-     `sudo apt-get install python-appindicator`  
-     `sudo apt-get install libnss3-tools`  
   - 后台运行：在终端中运行：    
      `xx_net.sh start/stop/restart`
   - 开机自启：在/etc/rc.local中添加一行：    
