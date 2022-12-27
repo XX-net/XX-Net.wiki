@@ -5,18 +5,17 @@
   - [[启用GAE模块]]
 
 - 快速设置
+  - [[创建个人AppID（图文详细版）|how to create my appids]]
+  - [[用gcloud部署GAE-APPID|如何部署GAE-APPID]]
   - [[各平台使用方法的简单介绍|How-to-use]]
   - [[使用Chrome浏览器设置(图文详细版）|使用Chrome浏览器]]
   - [[使用Firefox浏览器设置(图文详细版）|使用Firefox浏览器]]
-  - [[创建个人AppID（图文详细版）|how to create my appids]]
-  - [[用gcloud部署GAE-APPID|如何部署GAE-APPID]]
   - [[如何开启IPv6]]
-  - [[允许其它设备使用代理]]
+
 - 高级设置  
-  - [[托盘右键菜单简介|托盘右键菜单]]
   - [[“自动调整IP扫描线程数”选项|GoAgent Auto adjust scan ip thread num]]
-  - [[GAEProxy 的局域网代理（前置代理）|GoAgent Intranet proxy]]
   - [[GAEProxy配置文件说明|GoAgent Config file]]
+  - [[RC4密码|Rc4 password problem]]
 
 - 相关知识
   - [[“状态”页面]]
@@ -27,4 +26,3 @@
   - [[GAEProxy连接状态|GoAgent Connection status]]
   - [[GAEProxy的局限性|GoAgent Limitation]]
   - [[隐私与匿名性说明|Anonymity and Security]]
-  - [[RC4密码|Rc4 password problem]]
