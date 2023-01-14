@@ -1,6 +1,6 @@
-SwichySharp已经改名字为SwitchyOmega，虽然Chrome商店里面可以下载和搜索，但是，下载完成安装以后，会被要求更新为SwitchyOmega（可以选择无视这个提醒），所以，下面的介绍和流程将直接展示SwitchyOmega的安装，当然，如果之前有SwichySharp的配置，也可以导入到SwitchyOmega中，他们没有冲突。
+SwitchyOmega 是Chrome浏览器的代理切换插件。  
 
-* 下面的安装步骤将告诉你，在你的网络还没有能力访问Chrome的网上运用商店的做法。
+下面的安装步骤将告诉你，在你的网络还没有能力访问Chrome的网上运用商店的做法。
 
 ### 下载
 * XX-Net 目录下会有一个SwitchyOmega，里面有SwitchyOmega.crx 文件
@@ -29,14 +29,24 @@ SwichySharp已经改名字为SwitchyOmega，虽然Chrome商店里面可以下载
 1. 安装好SwitchyOmega了以后，在弹出的窗口中点击“**导入/导出**”；
 
 2. 选择“从备份文件恢复”，将XX-net目录下 SwitchyOmega文件夹->SwitchyOptions.bak（OmegaOptions.bak）导入进去；
-![image](https://user-images.githubusercontent.com/10395528/196031423-e5d48a3a-ebb9-41ff-9132-9eef5398b2e9.png)
+<img width="893" alt="Screenshot 2023-01-14 at 10 55 33 pm" src="https://user-images.githubusercontent.com/10395528/212466496-e955832d-18d7-4808-a5a4-ba40c02217c6.png">
+
 
 ### 使用
 
 1. 在Chrome浏览器的工具栏中找到SwitchyOmega（一个圆环的图标）；
 
-2. 点击下面的Smart-Rout 自动切换模式，或X-Tunnel，就可以实现代理了（一般选择自动切换模式）；
+2. 点击下面的Smart-Rout 自动切换模式，或X-Tunnel强制代理，就可以使用了（一般选择自动切换模式）；
 <img width="245" alt="Screen Shot 2022-10-18 at 11 59 12 am" src="https://user-images.githubusercontent.com/10395528/196299151-3cf7a159-acdb-4444-aaca-520a0a4ce6f8.png">
+
+使用选项：
+* 直接连接： 不使用任何代理。
+* 系统代理： 使用操作系统设置的代理（不推荐使用）
+* GAE-Proxy： 使用GAE代理模块，目前已经很少使用
+* **Smart-Router**： 智能代理，推荐使用，基本不需要干预，墙外网站使用代理，墙内网站直连快速
+* X-Tunnel：所有网站进过代理
+* GAE-Proxy自动切换：根据黑白名单自动切换使用GAE作为代理，很少使用了
+* X-Tunnel自动切换：根据黑白名单自动切换使用X-Tunnel
 
 
 ### 调试
@@ -48,3 +58,6 @@ A：有可能需要等一会，如果等待1分钟左右还没有反映，说明
 Q：X-Tunnel与X-Tunnel自动切换模式 有什么区别？
 
 A：如果设置为X-Tunnel，表示全局代理，浏览器的所有的数据都通过X-Tunnel传输；X-Tunnel自动切换模式只会将在PAC黑名单中的域名通过X-Tunnel传输，其他流量自动选择直接连接
+
+关于SwitchyOmega更详细的操作，可以参考官方文档：  
+https://github.com/FelisCatus/SwitchyOmega/wiki/GFWList
