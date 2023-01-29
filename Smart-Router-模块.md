@@ -18,7 +18,19 @@
 
 - 配置SwitchyOmega或相应的代理设置使用8086端口
 
-- 模块会优先尝试直连目标服务器，再尝试使用GAEProxy，最后再尝试X-Tunnel
+- 模块默认会优先尝试直连目标服务器，再尝试使用GAEProxy，最后再尝试X-Tunnel
+
+## 3. 配置规则
++ 黑名单 -> GAEProxy
++ 黑名单 -> X-Tunnel
++ 全部 -> SmartRouter
++ 全部 -> X-Tunnel
+
+黑名单是网上收集的被GFW列为黑名单的域名，这个列表对常用大的网站进行快速判断，但是更新不及时。   
+GAEProxy 大部分用户不会用到。  
+X-Tunnel 就是官方的代理通道。  
+默认是全部走SmartRouter 智能路由。  
+如果需要全局走代理，就选 “全部 -> X-Tunnel“
 
 
 ### 参考
