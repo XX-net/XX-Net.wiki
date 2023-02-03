@@ -16,7 +16,7 @@ Currently supports the first three languages<br>
 ————(On) (Eject) Automatically pop up [XX status](http://127.0.0.1:8085)<br>
 ———(Off) (No pop-up) No pop-up when booting [XX state](http://127.0.0.1:8085)
 
-* **Remote access is allowed, see [Help](https://github.com/XX-net/XX-Net/wiki/AllowRemoteConnectToWebControl)**<br>
+* **Remote access is allowed, see [[AllowRemoteConnectToWebControlEn]]**<br>
 ————(On) (Allow) Remote PC or other devices connect to this machine [XX state](http://127.0.0.1:8085)<br>
 ———(Off) (Not allowed) Remote PC or other equipment connected to this machine [XX status] (http://127.0.0.1:8085)
 
