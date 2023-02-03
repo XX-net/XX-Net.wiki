@@ -83,7 +83,7 @@ It may be that you currently only have a few available IPs. Due to the influence
 Please refer to: [["Google IP usage frequency limit" option|About ip connect interval]]<br>
 
 ### XX-Net is running normally but cannot bypass the wall
-When you open the blocked website, the browser displays "The page cannot be opened", which is the same as before breaking the wall. I can't find any records in the XX-Net logs related to the URL you opened, but there are other signs that XX-Net is running normally (see above: [Indicators for "good news"](https://github.com/ XX-net/XX-Net/wiki/Troubleshooting Manual#Indicators representing "good news")). <br>
+When you open the blocked website, the browser displays "The page cannot be opened", which is the same as before breaking the wall. I can't find any records in the XX-Net logs related to the URL you opened, but there are other signs that XX-Net is running normally (see above: [Indicators for "good news"](https://github.com/XX-net/XX-Net/wiki/Troubleshooting Manual#Indicators representing "good news")). <br>
 (For an example, see: [issue #749](https://github.com/XX-net/XX-Net/issues/749))<br>
 
 It's probably because you don't have a good proxy setup. See the article [[Setting Proxy]]. <br>
@@ -117,11 +117,11 @@ After the browser sets the proxy, install the [ncr plugin](https://chrome.google
 After closing XX-Net, the browser shows that it cannot connect to the proxy server and cannot access the Internet. (See: [issue #785](https://github.com/XX-net/XX-Net/issues/785) for an example)<br>
 
 Usually this problem comes from the browser's proxy settings. When the browser's proxy settings point to a certain address (such as XX-Net's 127.0.0.1:8087), but you close the software that provides the corresponding proxy, then it will fail to connect to the proxy server. The solution is to adjust the browser's proxy settings. <br>
-* For users who installed proxy switching plugins like [[SwichySharp|Install and use SwichySharp]], please check and modify their settings. <br>
+* For users who installed proxy switching plugins like [[SwichySharp|Install and use SwichySharpEn]], please check and modify their settings. <br>
 * For Windows users who have not installed the proxy switching plug-in, you can [[modify the proxy through the tray icon in the lower right corner|tray right-click menu]] and set it to "cancel global proxy". <br>
 * For other methods of modifying system proxy settings, please see: [[How to set proxy|Set proxy]]<br>
 
-Reference: [[Install and use SwichySharp]], [[Tray right-click menu]], [[How to set proxy | set proxy]]. <br>
+Reference: [[Install and use SwichySharpEN]], [[Tray right-click menu]], [[How to set proxy | set proxy]]. <br>
 
 ### After opening XX-NET, the domestic website (directly connected) cannot be opened
 Phenomenon:
