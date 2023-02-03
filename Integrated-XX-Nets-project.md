@@ -1,4 +1,4 @@
-*ChromeGAE
+* ChromeGAE
    http://www.ccav1.com/chromegae
    Integrate Google Chrome and XX-Net's automatic firewall browser
    Maintainer: Yanu
@@ -6,11 +6,11 @@
 * Integrate Firefox and XX-Net
    https://github.com/yeahwu/firefox-xx
 
-*plusburg
+* plusburg
    https://github.com/Plusburg/Plusburg
    Integrated XX-Net boot CD image
 
-*appifed-xx-net
+* appifed-xx-net
    https://github.com/binarydist/appified-xx-net
    In the Mac OS X environment, it becomes a standard Mac application
   
