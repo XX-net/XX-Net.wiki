@@ -1,4 +1,4 @@
-"Certificate errors" here generally refer to various errors related to ca.crt certificates.
+"Certificate Errors" here generally refer to various errors related to ca.crt certificates.
 
 # Typical errors
 ## The browser reports an error when opening the https:// link
