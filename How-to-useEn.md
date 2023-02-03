@@ -28,8 +28,8 @@ The following describes how to use it under each operating system platform:
    2. After the startup is complete, a browser will pop up, visit http://localhost:8085/
    3. A tray icon will appear in the lower right corner: click to pop up the above-mentioned XX-Net configuration page, and right-click to display [[Common function menu|Tray right-click menu]].
    4. When starting for the first time, you will be prompted to create a shortcut on the desktop, and you can choose according to your needs.
-   - Recommended [[Use Chrome browser]], [[Install-SwichyOmega|Install and use-SwitchyOmega]], plugins and configuration files can be found under the SwitchyOmega folder in the XX-Net directory.
-   - You can also select [[Use Firefox|Use Firefox]]. Requires [[manually import certificate|GoAgent Import CA#Firefox browser manual import method]]
+   - Recommended [[Use Chrome browser]], [[Install-SwichyOmega|Install and use-SwitchyOmegaEN]], plugins and configuration files can be found under the SwitchyOmega folder in the XX-Net directory.
+   - You can also select [[Use Firefox|Use Firefox]]. Requires [[manually import certificate|GoAgent Import CAEN]]
    - Failed to start, please close and double-click start.bat to start the program again, and send the log to the bug feedback area
 
    - WinXP, need to crack the number of tcp connections, it is recommended to use [tcp-z](https://github.com/XX-net/tcp-z/archive/master.zip)
