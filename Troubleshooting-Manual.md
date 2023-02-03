@@ -35,7 +35,7 @@ When deploying GAE, the appid is in use, causing the deployment to fail. Please 
 When deployment fails, please check if you [[Lesssecure apps enabled|https://www.google.com/settings/security/lesssecureapps]]. <br>
 
 ### password issue
-When deploying, it prompts that the password is wrong, or other password-related issues. Please refer to [[Deploy password problem]]. <br>
+When deploying, it prompts that the password is wrong, or other password-related issues. Please refer to [[Deploy password problemEn]]. <br>
 If you have enabled 2-step login authentication, you will need to [[set up app passwords|https://security.google.com/settings/security/apppasswords]]. <br>
 
 ### Reauthorization
