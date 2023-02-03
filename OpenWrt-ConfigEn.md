@@ -15,6 +15,7 @@ After the personal AppID is set on the computer version, and you can access the 
 5. Close xxnet, delete the previously copied python27 folder, copy the entire linux version xx-net folder to the root directory of the router through WinSCP, and change the folder name to `XX-Net`
 
 6. Then change the octal table in its properties to `0777`, and change the octal table in the properties of the `start` file in the XX-Net folder to `0777`
+
 ![image](https://user-images.githubusercontent.com/35646972/77602632-e6479200-6f48-11ea-9dbd-5e95ba5c1c5d.png)
 ![image](https://user-images.githubusercontent.com/35646972/77602678-01b29d00-6f49-11ea-9270-eb554e77315d.png)
 
