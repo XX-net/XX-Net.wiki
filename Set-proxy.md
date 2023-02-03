@@ -5,9 +5,9 @@ Contents of this page:
   - [[Use tray right-click menu settings|set proxy#Use tray right-click menu settings]]
   - [[Use browser proxy to switch plug-in|set proxy#Use browser proxy to switch plug-in]]
   - [[Manually set system proxy|set proxy#Manually set system proxy]]
-      - [[Windows system | set proxy #windows system]]
-      - [[OS X system | set proxy #os x system]]
-      - [[Linux system | set proxy #linux system]] <br>
+      - [[Windows system |set proxy#windows system]]
+      - [[OS X system |set proxy#os x system]]
+      - [[Linux system |set proxy#linux system]] <br>
 
 # Use tray right-click menu settings
 Right-click on the tray icon, [[tray right-click menu]] will pop up, providing common functions, including setting proxy.
