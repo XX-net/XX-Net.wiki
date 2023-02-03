@@ -6,8 +6,7 @@
    Click the Android icon and wait for 60 seconds to pack.
 
 ## 3. Install and run
-<img width="529" alt="Screenshot 2023-01-04 at 9 18 36 pm" src="https://user-images.githubusercontent.com/10395528/210512410-8f04d6f2-e991-4c2b-ac9e-574f7fbfe136 .png">
-
+<img width="529" alt="Screenshot 2023-01-04 at 9 18 36 pm" src="https://user-images.githubusercontent.com/10395528/210512410-8f04d6f2-e991-4c2b-ac9e-574f7fbfe136.png">
 ## 4. Login:
    Enter the user name and password to log in, if not, you can also log in through the token.
 ![login(1)](https://user-images.githubusercontent.com/10395528/210513292-0979812b-e9e8-4806-b86f-e7b710bba268.png)
