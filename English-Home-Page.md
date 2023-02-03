@@ -43,4 +43,4 @@
 
 - [[How to help XX-Net？|How to contributeEN]]
   - [[Technical Description]]
-  - [[How-to-translate]]
+  - [[How-to-translateEn]]
