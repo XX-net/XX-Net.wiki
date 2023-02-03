@@ -36,7 +36,7 @@ The following describes how to use it under each operating system platform:
    - Win8, win10 APP, need to use: https://loopback.codeplex.com/
    - Windows Server 2008, requires Visual C++ 2008 Redistributable - x86
 
-For two commonly used browsers, there are detailed graphic tutorials for beginners: [[use Firefox browser]], [[use Chrome browser]]
+For two commonly used browsers, there are detailed graphic tutorials for beginners: [[Use Firefox]] , [[use Chrome browser]]
 
 # Mac system
    1. Double-click start to start
