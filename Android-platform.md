@@ -30,4 +30,5 @@
 Google Play is currently unavailable and can be accessed through other markets:
 
 https://www.apkmirror.com/
+
 https://m.apkpure.com/
