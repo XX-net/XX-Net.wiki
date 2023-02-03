@@ -20,7 +20,7 @@ When posting an issue, it would be even better if you could attach complete stat
 ## Indicator representing "bad news"
 * Slow or unstable internet
 * The browser displays an error message (please find the specific error message title in this article)
-* [[GAEProxy Status Information|Configuration Page Introduction]] shows the block stat as [[connect block|GoAgent Blocked]] (meaning there is a problem with the network)
+* [[GAEProxy Status Information|Configuration Page Introduction]] shows the block stat as [[connect block|GoAgent BlockedEn]] (meaning there is a problem with the network)
 * The connect link in the GAEProxy status information is displayed as 0,0 (indicating that the GAE server has not been connected yet)
 * There are many words such as "_[DEBUG] create_ssl [IP address] fail:timed out_" in the log (indicating that this IP is unavailable)
 * There are many words like "_[DEBUG] report_connect_fail network fail_" in the log (indicating that there is a problem with the network)
