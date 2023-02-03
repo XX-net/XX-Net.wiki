@@ -24,7 +24,7 @@ The following describes how to use it under each operating system platform:
 
 #Windows system
    1. Run start.bat as administrator.
-     - Win7/8/10: Will prompt to request administrator privileges (needed by [[Install CA Certificate|GoAgent Import CA]]). Please click Agree.
+     - Win7/8/10: Will prompt to request administrator privileges (needed by [[Install CA Certificate|GoAgent Import CAEN]]). Please click Agree.
    2. After the startup is complete, a browser will pop up, visit http://localhost:8085/
    3. A tray icon will appear in the lower right corner: click to pop up the above-mentioned XX-Net configuration page, and right-click to display [[Common function menu|Tray right-click menu]].
    4. When starting for the first time, you will be prompted to create a shortcut on the desktop, and you can choose according to your needs.
