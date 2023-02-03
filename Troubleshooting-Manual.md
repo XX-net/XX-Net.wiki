@@ -45,7 +45,7 @@ Please refer to [[reauthorization|https://github.com/XX-net/XX-Net/wiki/%E5%85%B
 You can also review and supplement other deployment issues at [[here|Other deployment issues]]. <br>
 
 ## Windows issues:
-- [[Win10 port binding failed]]
+- [[Win10 port binding failedEn]]
 
 
 ## Linux and Mac system problems
