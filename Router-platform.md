@@ -1,5 +1,5 @@
 ## OpenWrt system installation
-[[OpenWrt-Config]]
+[[OpenWrt-ConfigEn]]
 
 [[Run XX-Net in OpenWrt-LEDE (2018.3.14-Update)]]
 
