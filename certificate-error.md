@@ -18,7 +18,7 @@ Graphic:<br>
 # General solution
 1. Open the XX-Net/data/gae_proxy directory and find the ca.crt file. If you don't need to change the certificate, keep this file and delete the certs folder.
 2. If you need to regenerate the certificate or replace the certificate, please delete the ca.crt file and the certs folder, and run XX-Net with administrator authority/root authority.
-3. If the certificate problem still exists at this time, please refer to [[Import Certificate Tutorial|GoAgent Import CA]] to import manually. Restart your browser or operating system if necessary.
+3. If the certificate problem still exists at this time, please refer to [[Import Certificate Tutorial|GoAgent Import CAEn]] to import manually. Restart your browser or operating system if necessary.
 4. If none of the above works, try to manually delete the old certificates saved in the system.
 
 For example: enter the settings page in chrome, at the bottom of the page -> "Show advanced settings..." -> "HTTPS/SSL" -> "Manage certificates"
