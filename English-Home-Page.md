@@ -41,6 +41,6 @@
 - [[Integrated XX-Nets project]]
 
 
-- [[How to help XX-Net？|How to contribute]]
+- [[How to help XX-Net？|How to contributeEN]]
   - [[Technical Description]]
   - [[How-to-translate]]
