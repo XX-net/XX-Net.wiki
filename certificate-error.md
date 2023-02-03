@@ -1,6 +1,6 @@
 "Certificate errors" here generally refer to various errors related to ca.crt certificates.
 
-# typical errors
+# Typical errors
 ## The browser reports an error when opening the https:// link
 The browser blocks access to the URL, displaying a warning text. To the effect that the identity of the website owner cannot be verified, server certificates cannot be trusted, security credentials are not reliable, etc.
 The title of the error message is similar to:<br>
