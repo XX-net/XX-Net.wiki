@@ -29,7 +29,7 @@ When posting an issue, it would be even better if you could attach complete stat
 # Download, install, and deploy issues
 ## Deployment failure
 ### APPID in use
-When deploying GAE, the appid is in use, causing the deployment to fail. Please refer to [[Deploy-fail-when-appid-in-use]]. <br>
+When deploying GAE, the appid is in use, causing the deployment to fail. Please refer to [[Deploy-fail-when-appid-in-useEN]]. <br>
 
 ### Enable weak security applications
 When deployment fails, please check if you [[Lesssecure apps enabled|https://www.google.com/settings/security/lesssecureapps]]. <br>
