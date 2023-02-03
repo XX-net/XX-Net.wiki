@@ -12,7 +12,7 @@ When posting an issue, it would be even better if you could attach complete stat
 ## Indicators representing "good news"
 * Able to circumvent the wall (although there are some problems), check the IP through the proxy and display it as a foreign address
 * Although there is a problem, the error message is different from before overcoming the wall (indicating that XX-Net has brought some changes, please find the specific error message in this article)
-* [[block stat|GoAgent Blocked]] in [[GAEProxy Status Information|Configuration Page Introduction]] is displayed as OK (indicating that the network is unblocked)
+* [[block stat|GoAgent BlockedEn]] in [[GAEProxy Status Information|Configuration Page Introduction]] is displayed as OK (indicating that the network is unblocked)
 * The connect link in the GAEProxy status information is not 0,0 (indicating that it is already connected to the GAE server)
 * When you open a website outside the wall, you can see the words of the relevant URL in the log. (It means that XX-Net has received the proxy request from the browser)
 * The words "_[DEBUG] create_ssl update [IP address] time:[time]_" can be seen in the log (indicating that this IP is available)
