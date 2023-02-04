@@ -34,7 +34,7 @@
 ## Troubleshooting
 
 - Daily use failure
-  - [[How to troubleshoot startup issues|How to get start error log]]
+  - [[How to troubleshoot startup issues|How to get start error logEn]]
   - [[Troubleshooting Manual]]
 
 ## Other Documents：
