@@ -14,7 +14,7 @@
 - advanced settings  
    - [["Auto adjust IP scan thread number" option | Auto adjust IP scan thread numberEn]]
    - [[GAEProxy configuration file description|GoAgent Config fileRn]]
-   - [[RC4 password|Rc4 password problem]]
+   - [[RC4 password|Rc4 password problemEn]]
 
 - related information
    - [["Status" page]]
