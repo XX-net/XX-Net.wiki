@@ -7,8 +7,8 @@
    - [[Create a personal AppID (graphic detailed version)|how to create my appidsEN]]
    - [[Deploy GAE-APPID with gcloud|How to deploy GAE-APPIDEN]]
    - [[A brief introduction of how to use each platform|How-to-useEn]]
-   - [[Use Chrome browser settings (graphic detailed version)|Use Chrome browserEN]]
-   - [[Use Firefox browser settings (graphic detailed version)|Use Firefox browserEn]]
+   - [[Use Chrome browser settings (graphic detailed version)|Use Chrome]]
+   - [[Use Firefox browser settings (graphic detailed version)|Use Firefox]]
    - [[How to enable IPv6]]
 
 - advanced settings  
