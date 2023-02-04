@@ -21,7 +21,7 @@
    - [["Configuration" page]]
    - [["Advanced" page]] (IP related)
    - [["log" page]]
-   - [[Google IP segment supported formats|GoAgent Scan Ip Range Format]]
-   - [[GAEProxy connection status|GoAgent Connection status]]
-   - [[GAEProxy Limitation|GoAgent Limitation]]
-   - [[Privacy and Anonymity Statement|Anonymity and Security]]
+   - [[Google IP segment supported formats|GoAgent Scan Ip Range FormatEn]]
+   - [[GAEProxy connection status|GoAgent Connection statusEn]]
+   - [[GAEProxy Limitation|GoAgent LimitationEn]]
+   - [[Privacy and Anonymity Statement|Anonymity and SecurityEn]]
