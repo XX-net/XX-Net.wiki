@@ -18,7 +18,7 @@ Education Network users who have not activated native IPv6: [Education Network I
 
 The specific conditions of each operating system are different, and the operation method is also different:
 
-- [[IPv6-Win10]]
+- [[IPv6-Win10|IPv6-Win10EN]]
 - [[IPv6-Win7]]
 - [[IPv6-Win7-Little White Guide]]
 - [[IPv6-WinXP]]
