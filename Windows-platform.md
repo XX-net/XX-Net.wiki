@@ -8,7 +8,8 @@
 
 ## 3. Startup
    Double-click start.vbs to start
-![WINFILE](https://user-images.githubusercontent.com/19918787/209076967-aeb6892e-501d-4ed3-8617-0d0f2460d6ac.png)
+![3  Startup](https://user-images.githubusercontent.com/19918787/216792014-dbba5057-0618-46f0-b864-bf228fb96332.png)
+
 
 * If a request for administrator privileges (User Account Control) pops up, please allow it.
 
