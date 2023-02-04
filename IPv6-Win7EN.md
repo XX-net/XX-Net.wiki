@@ -16,7 +16,7 @@ After each restart, you must execute `netsh int ipv6 add route ::/0 "valid Tered
 @echo off
 netsh int ipv6 add route ::/0 "Valid Teredo interface name" metric=1
 SET PYTHONPATH=
-"%~dp0%start.vbs" noconsole
+"%~dp0%start.vbs" noconsole   
 ```
 Send a shortcut to the desktop, change the "administrator authority", and start XX-Net with this shortcut in the future!
 ![20171007121255](https://user-images.githubusercontent.com/16462258/31304665-110bc54e-ab59-11e7-92d6-e87eaf3a0f2e.png)
@@ -24,7 +24,7 @@ Send a shortcut to the desktop, change the "administrator authority", and start 
 
 ### Summarize the steps of backtracking and troubleshooting
 1. Check the routing table, `netsh int ipv6 show route`, see if you have set the **unique** ` ::/0` item. If redundancy is not unique, see question 3 below. If not, skip to the next step to check.
-2. Check the teredo service status, `netsh int ipv6 show teredo`, see if **status** is `qualified`, [refer to the solution](http://ju.outofmemory.cn/entry/94277). If there is no **Status Line**, [Check if the IP Helper service is started](#issuecomment-334945915), for further reference["Failed to open the tunnel adapter"](#issuecomment-334978237) @qumaggot [Modify registry Method](https://github.com/XX-net/XX-Net/issues/6918#issuecomment-334987098) @FrankHB [Reference method](http://support.xbox.com/zh-CN/xbox- on-windows/social/troubleshoot-party-chat)
+2. Check the teredo service status, `netsh int ipv6 show teredo`, see if **status** is `qualified`, [refer to the solution](http://ju.outofmemory.cn/entry/94277). If there is no **Status Line**, [[Check if the IP Helper service is started|How to get native IPv6]]]] @qumaggot [Modify registry Method](https://github.com/XX-net/XX-Net/issues/6918#issuecomment-334987098) @FrankHB [Reference method](http://support.xbox.com/zh-CN/xbox- on-windows/social/troubleshoot-party-chat)
 3. Check whether the ISATAP status in **Policy Group** (run gpedit.msc to open) is as shown in the figure below
 
 ![isatap](https://user-images.githubusercontent.com/16462258/31307823-0ff8536c-ab9e-11e7-887f-505ef8c52a33.png)
