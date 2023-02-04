@@ -29,7 +29,7 @@
 - [[Smart Router Module]]
 
 ### GAE Module
-- [[GAE Module|GAE_Module]]
+- [[GAE Module|GAE_ModuleEn]]
 
 ## Troubleshooting
 
@@ -41,6 +41,6 @@
 - [[Integrated XX-Nets project]]
 
 
-- [[How to help XX-Net？|How to contributeEN]]
+- [[How to help XX-Net？|How to contributeEn]]
   - [[Technical Description]]
   - [[How-to-translateEn]]
