@@ -29,7 +29,7 @@ The specific instructions are as follows:
    3. public appid
    In principle, the owner of the appid you use has the ability to see what you visit.
    Therefore, this project tries to use the appid applied by the author himself for public use.
-   By limiting video requests, on the one hand, it can save the traffic quota of public appids, and on the other hand, it also encourages users to [[deploy their own appid|how to create my appids]], so they can use it with more confidence.
+   By limiting video requests, on the one hand, it can save the traffic quota of public appids, and on the other hand, it also encourages users to [[deploy their own appid|how to create my appidsEn]], so they can use it with more confidence.
 
 Special explanation:
 + XX-Net is unwilling to collect any personal information
@@ -46,4 +46,4 @@ Anonymity cannot be solved with one tool, please refer to:
 
 ## Summarize
 + Use Tor if transferring, viewing particularly sensitive information, and learn how to be anonymous
-+ Ordinary users, just [[deploy your own appid|how to create my appids]] is enough
++ Ordinary users, just [[deploy your own appid|how to create my appidsEn]] is enough
