@@ -12,7 +12,7 @@
    - [[How to enable IPv6]]
 
 - advanced settings  
-   - [["Auto adjust IP scan thread number" option | GoAgent Auto adjust scan ip thread num]]
+   - [["Auto adjust IP scan thread number" option | Auto adjust IP scan thread numberEn]]
    - [[GAEProxy configuration file description|GoAgent Config file]]
    - [[RC4 password|Rc4 password problem]]
 
