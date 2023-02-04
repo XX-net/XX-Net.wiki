@@ -4,11 +4,30 @@
 ![download_windows](https://user-images.githubusercontent.com/19918787/209074849-3b9b340d-6d16-451e-a567-9100a5e57c67.png)
 
 ## 2. Unzip
-   Unzip to the directory where you put the software
+  
+![Unzip 1](https://user-images.githubusercontent.com/19918787/216793898-9d3825a6-f664-468c-87f3-75ecc446ca7d.png)
+![Unzip 2](https://user-images.githubusercontent.com/19918787/216793899-6fc5fe79-2779-41bf-9048-5029bc2613fd.png)
+![Unzip 3](https://user-images.githubusercontent.com/19918787/216793900-736ab7ee-88d5-44ac-9a98-e8f27a2d9eda.png)
+![Unzip 4](https://user-images.githubusercontent.com/19918787/216793902-d2a36668-e9ca-41a9-8e85-b92d44a6a71a.png)
+![Unzip 5](https://user-images.githubusercontent.com/19918787/216793906-d8b1dc1d-86b9-4b17-bc16-90faa4baeb96.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 3. Startup
-   Double-click start.vbs to start
 ![3  Startup](https://user-images.githubusercontent.com/19918787/216792014-dbba5057-0618-46f0-b864-bf228fb96332.png)
+
+   Double-click start.vbs to start
+
 
 
 * If a request for administrator privileges (User Account Control) pops up, please allow it.
