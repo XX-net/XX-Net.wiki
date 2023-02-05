@@ -6,7 +6,9 @@
    Click the Android icon and wait for 60 seconds to pack.
 
 ## 3. Install and run
-<img width="529" alt="Screenshot 2023-01-04 at 9 18 36 pm" src="https://user-images.githubusercontent.com/10395528/210512410-8f04d6f2-e991-4c2b-ac9e-574f7fbfe136.png">
+![android allow download](https://user-images.githubusercontent.com/19918787/216853295-f6b7e1e5-e185-4dd0-88a9-f3e212996d7e.jpg)
+
+
 ## 4. Login:
    Enter the user name and password to log in, if not, you can also log in through the token.
 ![login(1)](https://user-images.githubusercontent.com/10395528/210513292-0979812b-e9e8-4806-b86f-e7b710bba268.png)
@@ -23,7 +25,8 @@
      System -> Settings -> App List
      You can choose which applications are allowed to bypass the wall and which ones are not. The default is to use XX-Net intelligent routing for automatic judgment.
      Generally, automatic judgment is enough, no setting is required, and manual control is performed when problems arise.
-![New Project(1)](https://user-images.githubusercontent.com/10395528/210513599-ca0bb8b8-03bb-485e-9b4b-128bcc0a22de.png)
+![android apps allow](https://user-images.githubusercontent.com/19918787/216853307-6f1f0457-4776-4202-b6a8-22ba2c43faff.jpg)
+
 
 
 ## 6. Application market
