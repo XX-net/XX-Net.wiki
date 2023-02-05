@@ -6,7 +6,8 @@
   点击安卓图标，需要等待60秒打包。
 
 ## 3. 安装，运行
-<img width="529" alt="Screenshot 2023-01-04 at 9 18 36 pm" src="https://user-images.githubusercontent.com/10395528/210512410-8f04d6f2-e991-4c2b-ac9e-574f7fbfe136.png">
+![android allow download](https://user-images.githubusercontent.com/19918787/216853206-dea46e52-5f46-4abb-babf-717d2dc14d25.jpg)
+
 
 ## 4. 登录： 
   输入用户名、密码登录，如果不行，也可以通过令牌登录。   
@@ -24,7 +25,8 @@
     系统->设置->应用列表    
     可以选择让哪些应用翻墙，哪些不翻墙，默认是全部走XX-Net智能路由，自动判断。  
     一般自动判断就可以了，不需要设置，遇到问题再手动控制。  
-![New Project(1)](https://user-images.githubusercontent.com/10395528/210513599-ca0bb8b8-03bb-485e-9b4b-128bcc0a22de.png)
+![android apps allow](https://user-images.githubusercontent.com/19918787/216853223-9b8f9e72-0895-456f-a043-a85ba72e93b7.jpg)
+
 
 
 ## 6、应用市场
