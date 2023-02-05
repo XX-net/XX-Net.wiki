@@ -17,22 +17,21 @@
 
 
 ## 6. Start using TestFlight
-![StartUsingTestFlight](https://user-images.githubusercontent.com/10395528/207724461-285a966f-411d-4a64-afdd-073708f54ae8.jpg)
+![t   c allow TF](https://user-images.githubusercontent.com/19918787/216851567-aafc8fd3-119a-4c85-810e-e46499e76b34.jpg)
 ## 7. Versions available for testing
-![ListAppXX-Net](https://user-images.githubusercontent.com/10395528/207724621-b2950233-2f60-45d8-a160-50b7e1856e6f.jpg)
+![Download XX-Net ](https://user-images.githubusercontent.com/19918787/216851619-859f4893-cafb-4fb3-bc91-971695d0a2c0.jpg)
 ## 8. Click "Accept" to agree to test XX-Net
-![AcceptXX-Net](https://user-images.githubusercontent.com/10395528/207724757-e7aaf45a-f352-4d13-87eb-f6d743051b09.jpg)
+![accept XX-Net VPN](https://user-images.githubusercontent.com/19918787/216851663-a2759e97-922e-47e9-bfd0-3c45557dceb3.jpg)
 ## 9. Click "Install" to install XX-Net
-![InstallXX-Net](https://user-images.githubusercontent.com/10395528/207724888-f5fad647-b1b2-4423-85db-9bad05436d9a.jpg)
+![accept XX-Net VPN](https://user-images.githubusercontent.com/19918787/216851750-67b5b22a-eea3-4a85-beb2-1560ae9d4610.jpg)
 ## 10. After the installation is complete, click "Allow" to start XX-Net
-![AfterInstallXX-Net](https://user-images.githubusercontent.com/10395528/207725192-c3e5b4cc-44c6-42db-b500-133bd1fea5a3.jpg)
+![Add XX-Net To VPN](https://user-images.githubusercontent.com/19918787/216851827-6221ae0d-9cba-4d0c-ae4d-480b3b50e333.jpg)
 ## 11. Paste the login token, log in to XX-Net, it will take about 1 minute to start for the first time
-![tokenlogin](https://user-images.githubusercontent.com/10395528/208209425-c290c4e2-2a10-4acc-a5e2-08dcea1b8d62.jpg)
-
+![Blank Login](https://user-images.githubusercontent.com/19918787/216851868-68a2cded-c378-43b1-af5c-8764a3265dac.jpg)
 ## 12. Log in successfully, display user information
-![UserInfo](https://user-images.githubusercontent.com/10395528/207725502-4b314e6b-9d80-4899-82df-9636cff4c656.jpg)
+![Test1 login](https://user-images.githubusercontent.com/19918787/216851931-60768a47-b379-4cac-bac3-a2b98e2df3f3.jpg)
 ## 13. Click the icon in the upper right corner to display the menu
-![MenuList](https://user-images.githubusercontent.com/10395528/207725675-2d8481f9-127e-4ae5-8ff2-dc52fd13e2fa.jpg)
+![Logined i 5 0 0](https://user-images.githubusercontent.com/19918787/216851974-4b40eebd-e485-497a-a9bf-fc6f6e1010b4.jpg)
 
 ## quit: 
 If you need to exit XX-Net VPN, please click "Exit" from the menu.
