@@ -7,12 +7,15 @@
 
 ## 3. Open the link via Apple mobile phone:
 ## https://testflight.apple.com/join/vDdoaZSJ
-![testflight](https://user-images.githubusercontent.com/10395528/207723998-7cd9d769-4734-4d96-9087-0bb1cb0331e4.jpg)
+
+![Step1 GetTF](https://user-images.githubusercontent.com/19918787/216851390-0d1e549d-8935-405a-a58a-74f7a7677524.jpg)
 
 ## 4. Install TestFlight, if it is already installed, you can skip to step 5
 ![install_testFlight](https://user-images.githubusercontent.com/10395528/207724178-412581a8-4ca7-4eb3-bddf-8e052b9afc1d.jpg)
 ## 5. Click "Allow" to receive notifications when a new version is released
-![aggress_testFlight](https://user-images.githubusercontent.com/10395528/207724323-4cc1dde0-00ea-4503-8227-1c0139e05499.jpg)
+![Step1 GetTF](https://user-images.githubusercontent.com/19918787/216851459-4e922e1a-e8ee-4578-a4e7-27827d7b2a27.jpg)
+
+
 ## 6. Start using TestFlight
 ![StartUsingTestFlight](https://user-images.githubusercontent.com/10395528/207724461-285a966f-411d-4a64-afdd-073708f54ae8.jpg)
 ## 7. Versions available for testing
