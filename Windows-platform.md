@@ -5,7 +5,7 @@
 
 ## 2. Unzip
   
-![Unzip 1](https://user-images.githubusercontent.com/19918787/216793898-9d3825a6-f664-468c-87f3-75ecc446ca7d.png)
+![Unzip 1](https://user-images.githubusercontent.com/19918787/216794121-3aa44d77-bebc-4c97-8bd6-656f83c9ee9d.png)
 ![Unzip 2](https://user-images.githubusercontent.com/19918787/216793899-6fc5fe79-2779-41bf-9048-5029bc2613fd.png)
 ![Unzip 3](https://user-images.githubusercontent.com/19918787/216793900-736ab7ee-88d5-44ac-9a98-e8f27a2d9eda.png)
 ![Unzip 4](https://user-images.githubusercontent.com/19918787/216793902-d2a36668-e9ca-41a9-8e85-b92d44a6a71a.png)
@@ -32,20 +32,21 @@
 
 * If a request for administrator privileges (User Account Control) pops up, please allow it.
 
-![Administrator permission request](https://cloud.githubusercontent.com/assets/6830787/10132435/079df852-6609-11e5-824d-06c8c4bb929b.PNG)
 
 * A firewall warning may pop up when running for the first time, please allow access.
 
-![Firewall warning](https://cloud.githubusercontent.com/assets/6830787/10131885/feb9afa4-6605-11e5-82c5-b2f15eb2ebd2.PNG)
+
 ## 4. Login
   Enter username and password to log in
-![Screenshot](https://user-images.githubusercontent.com/19918787/209077773-60685fc0-8d8b-4f84-a086-f5c6c7a61418.png)
+![Login Save 2](https://user-images.githubusercontent.com/19918787/216794402-22b2ac76-dc50-490a-96f4-a28354038717.png)
 
 
 ## 5. Switch proxy
 After XX-Net is running, an icon will appear in the lower right corner.
 Left-clicking this icon will pop up the browser configuration interface, and right-clicking will pop up the common function menu. <br>
-![Tray right-click menu](https://user-images.githubusercontent.com/10395528/40096200-6aae0fec-5902-11e8-8284-4912989f4cd2.png)<br>
+![Set Global PAC Proxy](https://user-images.githubusercontent.com/19918787/216794489-6276bf34-0423-4d39-ba98-bd1573a54ab9.png)
+
+<br>
 * **Settings**: Open [[WebUI configuration interface | configuration page introduction]]<br>
 * **Global proxy through GAE_proxy**: After clicking, set the system global proxy to URL 127.0.0.1 port 8087, and all supported programs access the Internet through XX-Net by default, via the GAE server proxy. The domestic website speed is relatively slow. You may not be able to access the Internet normally after closing XX-Net. <br>
 * **Globally through X-Tunnel proxy**: To use X-tunnel proxy, you need to register and log in to obtain traffic, good compatibility, fully encrypted communication, and high security. <br>
@@ -59,14 +60,19 @@ Left-clicking this icon will pop up the browser configuration interface, and rig
 ## 6. Troubleshooting
   If you encounter a situation that cannot be started, you can find out the problem through the following methods and report it to the developer xxne.dev@gmail.com
   Press the "Start" button, enter cmd, and press Enter to open the command line window
-![cmd1](https://user-images.githubusercontent.com/19918787/209080818-034c5e88-ed3a-4dd0-99d3-048f649a1044.png)
+![Command Prompt](https://user-images.githubusercontent.com/19918787/216794754-eccf4a85-887e-48b9-84a1-d148c443f870.png)
+
+
+
 
   Enter cd `XX-Net directory`, switch directory
   Enter `start.bat` to start XX-Net
-![cmd2](https://user-images.githubusercontent.com/19918787/209080833-d0a4f438-aca6-43d0-a0a7-d5db68eb5109.png)
+![CMD](https://user-images.githubusercontent.com/19918787/216794763-14e65621-9586-436d-ba67-3ab8c44f217e.png)
+
 
   Observe the log to see if there is any abnormality or red warning information.
-![cmd3](https://user-images.githubusercontent.com/19918787/209083043-c532e76a-e5a1-4afd-b099-246c2cb7ceb1.png)
+![cmd 1](https://user-images.githubusercontent.com/19918787/216794767-c4613cbd-a69d-4c5b-a486-edd5de4b3fea.png)
+
 
 ## Win7 can not start the solution:
 + Install windows6.1-kb2533623-x64 patch, or install UpdatePack7R2
