@@ -8,8 +8,10 @@ Some schools and corporate intranets need to set up a LAN proxy server before se
 ## 2. Setting method:
 
 Log in to [System Settings](http://127.0.0.1:8085/?module=launcher&menu=config), click "Pre-Agent":
+![lan proxy setting](https://user-images.githubusercontent.com/19918787/217083843-e0d3b8b7-4154-42d2-a7a2-2c204f41614e.png)
 
-![pre_proxy](https://user-images.githubusercontent.com/19918787/209275554-9f195401-c377-4f95-a5df-63ef4939359d.png)
+
+
 1. Turn on the "Front Proxy" switch
 1. Select proxy type
 1. Enter the proxy server ip
