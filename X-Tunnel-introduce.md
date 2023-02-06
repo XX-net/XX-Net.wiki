@@ -26,7 +26,8 @@ Currently, cloudflare and self-built servers are used as front-ends.
 The client's socks5 request is encapsulated into http protocol data, forwarded to the x_tunnel server through a proxy such as cloudflare, and then the x_tunnel server restores the socks5 request, connects to the target website, and then encapsulates the target website data into http protocol data, and sends it back to the client through cloudflare , and then restore it to the socks5 protocol, and return it to the PC, which can solve the problem of the server IP being blocked caused by the direct connection mode of SS.
 
 The structure diagram is as follows:
-![Xtunnel_GAE structure diagram](https://cloud.githubusercontent.com/assets/13867479/13545797/b4a18032-e2d2-11e5-8b30-a26e76d7dbce.JPG)
+![bad wall](https://user-images.githubusercontent.com/19918787/217084621-a6331779-1b9e-4e68-9fd6-7060c99debc2.png)
+
 
 #### Charges
 + Season Package 15$
