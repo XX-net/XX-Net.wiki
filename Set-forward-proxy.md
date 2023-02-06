@@ -2,8 +2,7 @@
 
 Ordinary home users generally do not need to set up a front proxy.
 Some schools and corporate intranets need to set up a LAN proxy server before setting up a pre-proxy.
-
-![pre_proxy_structure](https://user-images.githubusercontent.com/19918787/209275497-03d4971a-72b4-459b-af62-a6535379ea3c.png)
+![bad wall](https://user-images.githubusercontent.com/19918787/217082198-84d4b6d4-25cf-42cc-a89f-2d9f10276b28.png)
 
 
 ## 2. Setting method:
