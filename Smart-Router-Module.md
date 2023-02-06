@@ -1,5 +1,5 @@
-## 1. Intelligent routing module function:
-  The intelligent routing module is responsible for judging whether to go through the proxy, it can be used basically without setting, and achieves the best effect.
+## 1. Smart routing module function:
+  The Smart routing module is responsible for judging whether to go through the proxy, it can be used basically without setting, and achieves the best effect.  
   Of course, you can also customize the rules.
 
 - Automatically identify inside/outside websites
