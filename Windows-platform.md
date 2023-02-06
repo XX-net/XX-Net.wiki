@@ -42,12 +42,12 @@
 
 
 ## 5. Switch proxy
-After XX-Net is running, an icon will appear in the lower right corner.  
-Left-clicking this icon will pop up the browser configuration interface, and right-clicking will pop up the common function menu. <br>
-![Set Global PAC Proxy](https://user-images.githubusercontent.com/19918787/216794489-6276bf34-0423-4d39-ba98-bd1573a54ab9.png)
 
-<br>
-* Settings: Open [[WebUI configuration interface | configuration page introduction]]  
+After XX-Net is running, an icon will appear in the lower right corner.  
+Left-clicking this icon will pop up the browser configuration interface, and right-clicking will pop up the common function menu.  
+![Set Global PAC Proxy](https://user-images.githubusercontent.com/19918787/216794489-6276bf34-0423-4d39-ba98-bd1573a54ab9.png)  
+
+* **Settings**: Open [[WebUI configuration interface | configuration page introduction]]  
 * **Global** proxy through GAE_proxy**: After clicking, set the system global proxy to URL 127.0.0.1 port 8087, and all supported programs access the Internet through XX-Net by default, via the GAE server proxy. The domestic website speed is relatively slow. You may not be able to access the Internet normally after closing XX-Net.   
 * **Globally through X-Tunnel proxy**: To use X-tunnel proxy, you need to register and log in to obtain traffic, good compatibility, fully encrypted communication, and high security. <br>
 * **Globally through intelligent routing proxy**: Automatically determine the direct connection of the website inside the wall, the blacklist outside the wall through the proxy, and automatically try to connect to others. It is usually recommended to check this option when 
@@ -56,6 +56,7 @@ Left-clicking this icon will pop up the browser configuration interface, and rig
 * **Cancel Global Proxy**: Cancel all global proxy settings. All programs connect directly to the Internet by default.
 * **Restart each module**: In case of some status, restarting each module can solve it, which is more convenient than restarting the entire XX-Net.
 * **Quit**: Exit the program and close XX-Net.
+
 
 ## 6. Troubleshooting
   If you encounter a situation that cannot be started, you can find out the problem through the following methods and report it to the developer xxne.dev@gmail.com
