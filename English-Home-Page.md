@@ -11,7 +11,7 @@
 
 ### Launcher system module
 - [[Basic setting function]]
-    - [[“Automatic upgrade" option and related knowledge|Auto update]]
+    - [[“Automatic upgrade" option and related knowledge|Auto updateEn]]
     - [[Allow remote access, provide proxy services for other devices|AllowRemoteConnectToWebControlEn]]
     - [[How to hide XX-Net icon|How to hide XX Net windows tray En]]
     - [[Run with green software]]
