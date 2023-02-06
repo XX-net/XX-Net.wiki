@@ -28,10 +28,12 @@ Automatically check for updates: every time you boot, and every 24 hours after b
 
 * After starting XX-Net, open http://127.0.0.1:8085/?module=launcher&menu=config
 * Click "System" -> "Version", "Automatically upgrade to" option will appear
-![Set upgrade options](https://user-images.githubusercontent.com/16555025/39974527-07df3f5a-575c-11e8-9088-68df4ea210e7.png)
+![stable version](https://user-images.githubusercontent.com/19918787/216892208-afba43a3-de08-4541-b440-5d15d3344152.png)
+
 
 * Make a selection in the drop-down menu, and the words "Settings have been successfully saved." will appear at the top of the window, and the setting is complete.
-![system-version](https://user-images.githubusercontent.com/19918787/209239868-9a72aa1e-100d-48ab-8b67-e3f55698bd3e.png)
+![settings saved](https://user-images.githubusercontent.com/19918787/216893308-4a5c5af8-fb22-493e-a6e8-b470bbd7ab8d.png)
+
 
 # Upgrade Compatibility:
 When the major version number is upgraded, the client needs to be downloaded again, and in-app upgrades are not supported.
