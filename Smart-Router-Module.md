@@ -9,7 +9,9 @@
 - It is possible to specify certain websites to pass through the proxy or not to pass through the proxy
 - The ad filtering function can be turned on, and the ip or domain name that needs to be filtered can be customized
 - Support http/socks4/socks5/Linux RED protocol
-![smartrouter_config](https://user-images.githubusercontent.com/19918787/209241520-7efdecd5-7675-41a5-acb4-a9ebb586381a.png)
+ 
+![smart router con general](https://user-images.githubusercontent.com/19918787/217088033-f83adb3e-5830-479a-9308-de381b5a88ce.png)
+
 
 ## 2. Use
 
