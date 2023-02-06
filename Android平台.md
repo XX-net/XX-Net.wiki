@@ -26,7 +26,7 @@
     可以选择让哪些应用翻墙，哪些不翻墙，默认是全部走XX-Net智能路由，自动判断。  
     一般自动判断就可以了，不需要设置，遇到问题再手动控制。  
 
-
+![New Project(1)](https://user-images.githubusercontent.com/10395528/210513599-ca0bb8b8-03bb-485e-9b4b-128bcc0a22de.png)
 
 
 ## 6、应用市场
