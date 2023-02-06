@@ -10,7 +10,7 @@
 `unzip XX-Net-linux-5.0.3.zip`
 
 ## 3. Startup
-`cd XX-Net`
+`cd XX-Net`  
 `./start`
 
 
