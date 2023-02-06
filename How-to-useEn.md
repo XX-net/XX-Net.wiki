@@ -54,7 +54,9 @@ Note:
   `sudo apt-get install libnss3-tools`
    - Configure http proxy localhost 8087, check all protocols to use this proxy.
    Such as Firefox, if the management page does not pop up, please enter 127.0.0.1:8085 in the address bar, pay attention to the difference with the proxy port:
-![](https://github.com/sonichy/CMDU/blob/master/Firefox%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE.png)
+
+![Screenshot(2)](https://user-images.githubusercontent.com/19918787/217089891-b06183e4-0788-48c9-a136-9f086525b5cf.png)
+
      Recommend Chrome + SwitchyOmega
    - To run in the background: run in a terminal:
       `xx_net.sh start/stop/restart`
