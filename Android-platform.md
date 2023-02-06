@@ -24,9 +24,9 @@
 
 
    ### 5.2 Select which applications do not use proxy
-     System -> Settings -> App List
-     You can choose which applications are allowed to bypass the wall and which ones are not. The default is to use XX-Net intelligent routing for automatic judgment.
-     Generally, automatic judgment is enough, no setting is required, and manual control is performed when problems arise.
+System -> Settings -> App List  
+You can choose which applications are allowed to bypass the wall and which ones are not. The default is to use XX-Net intelligent routing for automatic judgment.  
+Generally, automatic judgment is enough, no setting is required, and manual control is performed when problems arise.  
 ![android apps allow](https://user-images.githubusercontent.com/19918787/216853307-6f1f0457-4776-4202-b6a8-22ba2c43faff.jpg)
 
 
