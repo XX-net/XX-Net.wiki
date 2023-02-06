@@ -9,7 +9,7 @@
 
 ## Detailed documentation for each module
 
-### Launcher system module
+### Launcher module
 - [[Basic setting function]]
     - [[“Automatic upgrade" option and related knowledge|Auto updateEn]]
     - [[Allow remote access, provide proxy services for other devices|AllowRemoteConnectToWebControlEn]]
@@ -24,7 +24,7 @@
 - [[Modify the listening port|X-Tunnel-Config-fileEn]]
 - [[Designated server|X-Tunnel-use-special-serverEn]]
 
-### Smart Router Smart Routing Module
+### Smart Router Module
 
 - [[Smart Router Module]]
 
