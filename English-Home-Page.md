@@ -22,7 +22,7 @@
 
 - [[X-Tunnel introduce]]
 - [[Modify the listening port|X-Tunnel-Config-fileEn]]
-- [[Designated server|X-Tunnel-use-special-server]]
+- [[Designated server|X-Tunnel-use-special-serverEn]]
 
 ### Smart Router Smart Routing Module
 
