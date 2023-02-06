@@ -42,8 +42,9 @@ Left-clicking this icon will pop up the browser configuration interface, and rig
 * **Quit**: Exit the program and close XX-Net.
 
 ## 6. Troubleshooting
-  If you encounter a situation that cannot be started, you can find out the problem through the following methods and report it to the developer xxne.dev@gmail.com
+  If you encounter a situation that cannot be started, you can find out the problem through the following methods and report it to the developer xxne.dev@gmail.com  
   Open Terminal, switch to the XX-Net directory, execute `./start -f` to start, and check the exception log
 
 ## 7. Use the Chrome browser extension to switch the proxy
+  Optional you can use Chrome and install SwitchyOmega to switch proxy easily.
    [[Install and use - SwitchyOmega]]
