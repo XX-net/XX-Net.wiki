@@ -1,51 +1,39 @@
 ## 1. Download
-  Log in to https://xx-net.com
-  Go to the download page and choose to download according to the operating system
-![download_windows](https://user-images.githubusercontent.com/19918787/209074849-3b9b340d-6d16-451e-a567-9100a5e57c67.png)
+  Log in to https://xx-net.com  
+  Go to the download page and choose to download according to the operating system  
+![download_windows](https://user-images.githubusercontent.com/19918787/209074849-3b9b340d-6d16-451e-a567-9100a5e57c67.png)  
 
-## 2. Unzip
+## 2. Unzip  
   
-![Unzip 1](https://user-images.githubusercontent.com/19918787/216794121-3aa44d77-bebc-4c97-8bd6-656f83c9ee9d.png)
-![Unzip 2](https://user-images.githubusercontent.com/19918787/216793899-6fc5fe79-2779-41bf-9048-5029bc2613fd.png)
-![Unzip 3](https://user-images.githubusercontent.com/19918787/216793900-736ab7ee-88d5-44ac-9a98-e8f27a2d9eda.png)
-![Unzip 4](https://user-images.githubusercontent.com/19918787/217100015-dfa3c22f-85a4-46a6-8922-69cd9978fd69.png)
-![Unzip 5](https://user-images.githubusercontent.com/19918787/217100022-301efe3c-205c-4ae0-8d75-94d25071aa02.png)
+![Unzip 1](https://user-images.githubusercontent.com/19918787/216794121-3aa44d77-bebc-4c97-8bd6-656f83c9ee9d.png)  
+![Unzip 2](https://user-images.githubusercontent.com/19918787/216793899-6fc5fe79-2779-41bf-9048-5029bc2613fd.png)  
+![Unzip 3](https://user-images.githubusercontent.com/19918787/216793900-736ab7ee-88d5-44ac-9a98-e8f27a2d9eda.png)  
+![Unzip 4](https://user-images.githubusercontent.com/19918787/217100015-dfa3c22f-85a4-46a6-8922-69cd9978fd69.png)  
+![Unzip 5](https://user-images.githubusercontent.com/19918787/217100598-2a221212-b7b9-4c49-a3d9-558b839209ef.png)  
+
+
+## 3. Startup  
+![3  Startup](https://user-images.githubusercontent.com/19918787/216792014-dbba5057-0618-46f0-b864-bf228fb96332.png)  
+
+   Double-click start.vbs to start  
 
 
 
+* If a request for administrator privileges (User Account Control) pops up, please allow it.  
 
 
+* A firewall warning may pop up when running for the first time, please allow access.  
 
 
+## 4. Login  
+  Enter username and password to log in  
+![Login Save 2](https://user-images.githubusercontent.com/19918787/216794402-22b2ac76-dc50-490a-96f4-a28354038717.png)  
 
 
+## 5. Switch proxy  
 
-
-
-
-
-## 3. Startup
-![3  Startup](https://user-images.githubusercontent.com/19918787/216792014-dbba5057-0618-46f0-b864-bf228fb96332.png)
-
-   Double-click start.vbs to start
-
-
-
-* If a request for administrator privileges (User Account Control) pops up, please allow it.
-
-
-* A firewall warning may pop up when running for the first time, please allow access.
-
-
-## 4. Login
-  Enter username and password to log in
-![Login Save 2](https://user-images.githubusercontent.com/19918787/216794402-22b2ac76-dc50-490a-96f4-a28354038717.png)
-
-
-## 5. Switch proxy
-
-After XX-Net is running, an icon will appear in the lower right corner.  
-Left-clicking this icon will pop up the browser configuration interface, and right-clicking will pop up the common function menu.  
+After XX-Net is running, an icon will appear in the lower right corner.    
+Left-clicking this icon will pop up the browser configuration interface, and right-clicking will pop up the common function menu.    
 ![Set Global PAC Proxy](https://user-images.githubusercontent.com/19918787/216794489-6276bf34-0423-4d39-ba98-bd1573a54ab9.png)  
 
 * **Settings**: Open [[WebUI configuration interface | configuration page introduction]]  
