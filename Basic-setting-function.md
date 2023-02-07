@@ -1,6 +1,7 @@
 Click "System" -> "Management":
  
-![system-config](https://user-images.githubusercontent.com/19918787/209238571-0d2c8d02-5d3b-4f7d-8799-6395eed2a02d.png)
+![system config](https://user-images.githubusercontent.com/19918787/217119419-072946eb-6115-4341-b3a6-2f8e72ccf637.png)
+
 
 
 * **Language**<br>
