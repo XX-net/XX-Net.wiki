@@ -13,7 +13,8 @@ Paypal类似支付宝，可以转账，可以付款买东西，可以绑定银�
 * 中国居民身份（个人）信息，
 
 # 注册过程
-访问 https://paypal.com，点击“注册”：  
+访问 https://paypal.com
+点击“注册”：  
 ![image](https://user-images.githubusercontent.com/19918787/218229427-ec390130-0551-4ca5-8332-cae47e30cb6a.png)  
 一般用户选择 “个人账户”即可。  
 
