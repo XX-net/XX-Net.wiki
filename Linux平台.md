@@ -12,10 +12,15 @@
 `cd XX-Net`  
 `./start`
 
+ 如果需要远程进行配置，可以用下面的命令启动：  
+`./start -allow_remote`
 
 ## 4. 登陆  
- 输入用户名、密码登陆  
+ 启动浏览器，访问 http://localhost:8085  
 ![Screenshot](https://user-images.githubusercontent.com/19918787/209077773-60685fc0-8d8b-4f84-a086-f5c6c7a61418.png)
+
+ 输入用户名、密码登陆.  
+ 对于没有图形界面的linux，可以考虑把其他电脑上已经登录好的XX-Net下，把data目录拷贝过来使用。
 
 ## 5. Firefox 设置代理插件
   [[Firefox 设置代理插件]]
