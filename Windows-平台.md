@@ -49,6 +49,7 @@ XX-Net运行后，会在右下角出现一个图标。
 
 ## Win7无法启动的解决办法：
 + 安装[[windows6.1-kb2533623-x64|https://support.microsoft.com/en-us/topic/microsoft-security-advisory-insecure-library-loading-could-allow-remote-code-execution-486ea436-2d47-27e5-6cb9-26ab7230c704]]补丁，或者安装UpdatePack7R2
++ 遇到 “丢失 api-ms-win-core-path-l1-1-0.dll" 错误，请另外下载Win7版本，Win10 版本无法在win7下运行。
 
 ## 7. 使用Chrome浏览器插件切换代理
   [[安装和使用-SwitchyOmega]]
