@@ -48,7 +48,7 @@ XX-Net运行后，会在右下角出现一个图标。
 ![cmd3](https://user-images.githubusercontent.com/19918787/209083043-c532e76a-e5a1-4afd-b099-246c2cb7ceb1.png)
 
 ## Win7无法启动的解决办法：
-+ 安装windows6.1-kb2533623-x64补丁，或者安装UpdatePack7R2
++ 安装[[windows6.1-kb2533623-x64|https://support.microsoft.com/en-us/topic/microsoft-security-advisory-insecure-library-loading-could-allow-remote-code-execution-486ea436-2d47-27e5-6cb9-26ab7230c704]]补丁，或者安装UpdatePack7R2
 
 ## 7. 使用Chrome浏览器插件切换代理
   [[安装和使用-SwitchyOmega]]
