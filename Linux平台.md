@@ -24,6 +24,7 @@
 
 ## 5. Firefox 设置代理插件
   [[Firefox 设置代理插件]]
+  [[Firefox 手动设置代理]]
 
 ## 6. 使用Chrome浏览器插件切换代理
   [[安装和使用-SwitchyOmega]]
