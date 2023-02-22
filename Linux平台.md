@@ -23,8 +23,8 @@
  对于没有图形界面的linux，可以考虑把其他电脑上已经登录好的XX-Net下，把data目录拷贝过来使用。
 
 ## 5. Firefox 设置代理插件
-  [[Firefox 设置代理插件]]
-  [[Firefox 手动设置代理]]
+ - [[Firefox 设置代理插件]]  
+ - [[Firefox 手动设置代理]]  
 
 ## 6. 使用Chrome浏览器插件切换代理
   [[安装和使用-SwitchyOmega]]
