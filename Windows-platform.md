@@ -27,7 +27,8 @@
 
 ## 4. Login  
   Enter username and password to log in  
-![Login Save 2](https://user-images.githubusercontent.com/19918787/216794402-22b2ac76-dc50-490a-96f4-a28354038717.png)  
+<img width="819" alt="Screenshot 2023-02-28 at 12 02 06 pm" src="https://user-images.githubusercontent.com/10395528/221709081-30e7ef9e-da4a-4e04-abd8-29958b177734.png">
+
 
 
 ## 5. Switch proxy  
