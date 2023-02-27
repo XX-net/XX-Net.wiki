@@ -27,7 +27,7 @@
 
 ## 4. Login  
   Enter username and password to log in  
-<img width="819" alt="Screenshot 2023-02-28 at 12 02 06 pm" src="https://user-images.githubusercontent.com/10395528/221709081-30e7ef9e-da4a-4e04-abd8-29958b177734.png">
+<img width="824" alt="Screenshot 2023-02-28 at 12 04 35 pm" src="https://user-images.githubusercontent.com/10395528/221709362-1cb27b5b-56d2-44f1-812b-7a4f62cf8fee.png">
 
 
 
