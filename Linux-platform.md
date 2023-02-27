@@ -16,7 +16,7 @@
 
 ## 4. Login
   Enter username and password to log in
-![Login Save 2](https://user-images.githubusercontent.com/19918787/216850275-db1b7fe1-a000-4ff5-ab06-df80a79eb077.png)
+<img width="824" alt="Screenshot 2023-02-28 at 12 04 35 pm" src="https://user-images.githubusercontent.com/10395528/221709362-1cb27b5b-56d2-44f1-812b-7a4f62cf8fee.png">
 
 ## 5. Firefox settings proxy plugin
    [[Firefox Settings Proxy Plugin]]
