@@ -1,8 +1,8 @@
-paypal注册其实很简单.  
+PayPal注册其实很简单.  
 
 # PayPal介绍
-PayPal成立于1998年，是互联网支付的第一大公司，目前大部分国外在线服务都支持Paypal.  
-Paypal类似支付宝，可以转账，可以付款买东西，可以绑定银联卡。而且Paypal保护消费者，消费不满意可以发起退款，使用非常方便。 
+PayPal成立于1998年，是互联网支付的第一大公司，目前大部分国外在线服务都支持PayPal.  
+PayPal类似支付宝，可以转账，可以付款买东西，可以绑定银联卡。而且Paypal保护消费者，消费不满意可以发起退款，使用非常方便。 
 
 
 # PayPal注册需要的材料
@@ -26,7 +26,7 @@ Paypal类似支付宝，可以转账，可以付款买东西，可以绑定银�
 ![image](https://user-images.githubusercontent.com/19918787/218229658-22ff076e-9787-4a27-aaf9-2a05937026bb.png)  
 ![image](https://user-images.githubusercontent.com/19918787/218229691-f20129aa-0a83-4774-8fa3-ab07b172b22e.png)  
 
-到这里就完成了，可以开始用Paypal 付款消费了。  
-登陆支付页面，选Paypal支付，一步一步操作下去即可完成支付购买。
+到这里就完成了，可以开始用PayPal 付款消费了。  
+登陆[[官网购买页面|https://xx-net.com/order_plan]]，选PayPal支付，一步一步操作下去即可完成支付购买。
 
 
