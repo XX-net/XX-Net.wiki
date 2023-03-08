@@ -42,6 +42,13 @@ for solution in response.choices:
      print(solution.text)
 ```
 
+# 规则： 
++ 每个付费用户赠送一百万token
++ 购买更多token 的付费功能正在开发中
++ 目前客户端界面上的ChatGPT功能比较简单，每一个提问都是独立的，因此建议每次提问带上所有背景信息。
+  界面上的功能会持续改进，欢迎大家在Issue区留言提需求。
++ openai API代理目前只支持Chat Completion，更多功能大家可以提需求，根据大家需要排优先级逐个支持。
+
 # 参考资料：
 - https://github.com/reorx/awesome-chatgpt-api/blob/master/README_cn.md
 - https://github.com/taranjeet/awesome-chatgpt
