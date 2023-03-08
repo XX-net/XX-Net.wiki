@@ -8,6 +8,8 @@ In order to satisfy everyone to experience the latest artificial intelligence, X
 
 # Play with ChatGPT：
 Open [XX-Net ChatGPT page](http://localhost:8085/?module=x_tunnel&menu=chatgpt), enter a question, and you can get the answer.  
+![Screenshot(2)](https://user-images.githubusercontent.com/10395528/223875148-3fbfed83-c962-45a3-a4be-f80979e58140.png)
+
 Please refer to [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) for how to prompt
 
 # Call OpenAI API
