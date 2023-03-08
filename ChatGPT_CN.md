@@ -7,8 +7,10 @@ ChatGPT 是OpenAI推出的人工智能聊天服务。
 + 只需要一个XX-Net帐号，即可使用ChatGPT  
 
 # 直接使用：
-打开 [客户端ChatGPT页面](http://localhost:8085/?module=x_tunnel&menu=chatgpt)， 输入提问，即可获得人工智能的回答。  
-如何更好的提问，请参考[用法推荐](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)  
+打开 [客户端ChatGPT页面](http://localhost:8085/?module=x_tunnel&menu=chatgpt)， 输入提问，即可获得ChatGPT的回答。   
+![Screenshot(1)](https://user-images.githubusercontent.com/10395528/223874703-d5b78f5b-086b-44cd-a6a0-5acd09e67696.png)
+
+如何更好的提问，请参考[推荐用法](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)  
 
 # 调用OpenAI API
 XX-Net 本地客户端提供访问ChatGPT API功能，使用方法非常简单，只需要把openai的网址换成本地8085端口：  
