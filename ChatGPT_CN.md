@@ -1,0 +1,46 @@
+# 简介
+ChatGPT 是OpenAI推出的人工智能聊天服务。  
+为了满足大家体验最新的人工智能，XX-Net实现了一站式解决方案：  
++ 不需要获得国外的手机号码  
++ 不需要另外找翻墙工具
++ 不需要国外的信用卡来绑定账户
++ 只需要一个XX-Net帐号，即可使用ChatGPT  
+
+# 直接使用：
+打开 [客户端ChatGPT页面](http://localhost:8085/?module=x_tunnel&menu=chatgpt)， 输入提问，即可获得人工智能的回答。  
+如何更好的提问，请参考[用法推荐](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)  
+
+# 调用OpenAI API
+XX-Net 本地客户端提供访问ChatGPT API功能，使用方法非常简单，只需要把openai的网址换成本地8085端口：  
+shell 方式：  
+```
+curl -v  http://localhost:8085/openai/v1/completions \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "model": "text-davinci-003",
+  "prompt": "Say this is a test",
+  "max_tokens": 7,
+  "temperature": 0
+}'
+```
+
+Python方式：  
+```
+import openai
+
+openai.api_key = "abc"
+openai.api_base = "http://localhost:8085/openai/v1"
+
+response = openai.Completion.create(model="text-davinci-003",
+                                            prompt="Say this is a test",
+                                            temperature=0,
+                                            max_tokens=7
+                                            )
+for solution in response.choices:
+     print(solution.text)
+```
+
+# 参考资料：
+- https://github.com/reorx/awesome-chatgpt-api/blob/master/README_cn.md
+- https://github.com/taranjeet/awesome-chatgpt
+- https://github.com/jqueryscript/ChatGPT-Resources
