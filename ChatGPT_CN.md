@@ -16,13 +16,11 @@ ChatGPT 是OpenAI推出的人工智能聊天服务。
 XX-Net 本地客户端提供访问ChatGPT API功能，使用方法非常简单，只需要把openai的网址换成本地8085端口：  
 shell 方式：  
 ```
-curl -v  http://localhost:8085/openai/v1/completions \
+curl -v  http://localhost:8085/openai/v1/chat/completions \
   -H 'Content-Type: application/json' \
   -d '{
-  "model": "text-davinci-003",
-  "prompt": "Say this is a test",
-  "max_tokens": 7,
-  "temperature": 0
+  "model": "gpt-3.5-turbo",
+  "messages": [{"role": "user", "content": "Hello!"}]
 }'
 ```
 
