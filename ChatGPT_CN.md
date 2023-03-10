@@ -41,6 +41,9 @@ response = openai.Completion.create(model="text-davinci-003",
 for solution in response.choices:
      print(solution.text)
 ```
+API文档：    
+- [官方api文档（英文）](https://platform.openai.com/docs/api-reference/completions)  
+- [API的中文翻译文档](https://github.com/xiexin12138/OpenAI-API-Chinese/blob/main/API%E5%8F%82%E8%80%83/%E4%BC%9A%E8%AF%9D(Chat).md)  
 
 # 规则： 
 + 每个付费用户赠送一百万token
