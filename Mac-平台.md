@@ -36,7 +36,23 @@ XX-Net运行后，会在右下角出现一个图标。
 
 ## 6. 故障排除
  如果遇上无法启动的情况，可以通过下面的方法找出问题，并报告给开发者 xxne.dev@gmail.com  
- 打开Terminal，切换到XX-Net目录，执行 `./start -f` 启动，查看异常日志
+ 打开Terminal，切换到XX-Net目录，执行 `./start -f` 启动，查看异常日志。
 
-## 7. 使用Chrome浏览器插件切换代理
+#### 常见问题：
+
+- M1 启动失败：
+```
+Start version:5.1.0
+Darwin using embedded python.
+assertion failed [header->version <= kProjectSourceVersion]: runtime library is newer than runtime
+(Library.cpp:99 init)
+ ./start: line 55: 14691 Abort trap: 6           ${PYTHON} code/${VERSION}/launcher/start.py $@
+```
+解决方法：命令行执行下面的命令，重新安装Rosetta 2：
+```
+/usr/sbin/softwareupdate --install-rosetta --agree-to-license
+```
+安装完后重新启动 XX-Net即可。  
+
+## 7. 使用Chrome浏览器插件方便切换代理
   [[安装和使用-SwitchyOmega]]
