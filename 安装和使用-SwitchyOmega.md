@@ -2,23 +2,18 @@ SwitchyOmega 是Chrome浏览器的代理切换插件。
 
 下面的安装步骤将告诉你，在你的网络还没有能力访问Chrome的网上运用商店的做法。
 
-### 下载
-* XX-Net 目录下会有一个SwitchyOmega，里面有SwitchyOmega.crx 文件
-* 也可以从官方下载：[https://github.com/FelisCatus/SwitchyOmega/releases](https://yip.su/2OGky2)
 
-
-### 安装
+### 直接从Chrome扩展市场安装
+如果已经翻墙，可以直接安装：  
 1. 打开Chrome；
-2. 选择更多工具 ->拓展程序(在更老的chrome中，“设置”选项 -> 扩展程序)；
-3. 将下载好的SwitchyOmega_Chromium.crx直接拖入到Chrome的页面内；
+2. https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif
 
-![installation](https://user-images.githubusercontent.com/14904657/31257672-624ac3da-aa6c-11e7-8318-795ad1e01707.jpg)
 
 ### 开发者模式安装
-  如果上面的方式安装失败，可以按下面的步骤进行：
-1. 把SwitchyOmega.crx 改名为SwitchyOmega.zip
+  如果无法直接安装，可以按下面的步骤进行：
+1. XX-Net 目录下会有一个SwitchyOmega，里面有SwitchyOmega.zip  
+  如果没有，可以手动下载： https://github.com/XX-net/XX-Net/releases/download/5.1.1/SwitchyOmega.zip  
 2. 解压 SwitchyOmega.zip
-3. 把里面的目录 _metadata 改名为 metadata
 4. 打开Chrome，选择更多工具 -> 拓展程序
 5. 点击右上角的开发者模式，切换到打开状态
 6. 点击 “加载已解压扩展程序”，选择刚才解压后的目录  
