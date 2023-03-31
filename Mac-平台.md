@@ -40,13 +40,17 @@ XX-Net运行后，会在右下角出现一个图标。
 
 #### 常见问题：
 
-- M1 启动失败：
+- M1/M2 启动失败：
 ```
 Start version:5.1.0
 Darwin using embedded python.
 assertion failed [header->version <= kProjectSourceVersion]: runtime library is newer than runtime
 (Library.cpp:99 init)
  ./start: line 55: 14691 Abort trap: 6           ${PYTHON} code/${VERSION}/launcher/start.py $@
+```
+或者：
+```
+./start: line 56: python3/bin/python3: Bad CPU type in executable
 ```
 解决方法：命令行执行下面的命令，重新安装Rosetta 2：
 ```
