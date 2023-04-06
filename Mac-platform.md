@@ -45,10 +45,10 @@ Left-clicking this icon will pop up the browser configuration interface, and rig
 ## 6. Troubleshooting
 
 
-If Mac block you from running the start like this:  
+If Mac block you from running the start like this:   
 ![image](https://user-images.githubusercontent.com/10395528/230346735-7e49a064-7a87-46ef-b4f7-7073f5a38abe.png)
 
-You can open System Preferences, Go to Security & Privacy. Click the Open Anyway button in the General pane to confirm your intent to open the app. 
+You can open System Preferences, Go to Security & Privacy. Click the Open Anyway button in the General pane to confirm your intent to open the app.   
 <img width="606" alt="Screenshot 2023-04-06 at 10 12 59 PM" src="https://user-images.githubusercontent.com/10395528/230347572-299f08a0-e584-479f-8511-7fe2557fff26.png">
 
 
