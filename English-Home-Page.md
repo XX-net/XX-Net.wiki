@@ -16,7 +16,7 @@
     - [[How to hide XX-Net icon|How to hide XX Net windows tray En]]
     - [[Run with green software]]
 - [["About" page]]
-- [[Set forward proxy]]
+- [[Set LAN proxy]]
 
 ### X-Tunnel module
 
