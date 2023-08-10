@@ -1,24 +1,12 @@
-经过众多同仁的协助、测试，目前可以在 OpenWrt 和 LEDE 中顺利运行。现将教程说明如下。
 
-2018.3.14
-
-### 需要的条件：
-1. 首先你需要公网 IP。如果没有公网 IP，那么无法保证顺利运行。建议使用 IPv6。
 
 2. 安装必要的插件
-通过 SSH 运行：
-
-```
-opkg update
-opkg install python-pyopenssl
-```
-
 ### 具体步骤：
-1. 下载 XX-Net。
+1. 下载 XX-Net general 版本，通过scp上传到OpenWrt
 
-2. 将 XX-Net 放到某个位置（下记 /XX-Net）
-
-3. 修改 XX-Net 文件夹属性为 777。
+2. 登陆 OpenWrt，解压 XX-Net
+  cd XX-Net
+  ./start
 
 4. 在「系统-启动项-本地启动脚本」的「exit 0」前面添加如下命令：
 
