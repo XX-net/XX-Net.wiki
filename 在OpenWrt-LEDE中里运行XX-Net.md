@@ -33,15 +33,18 @@
 
 4. 配置TCP转发规则：
   执行：  
-  `./start set_iptables`  
+  `./start set_iptables br-lan`  
   配置之后，所有连接到路由器上设备的网络请求都会转发给XX-Net实现自动翻墙。  
+
+  其中br-lan是lan的名字  
+  ![路由器Lan设备名](https://user-images.githubusercontent.com/35646972/77602127-96b49680-6f47-11ea-9e7d-bc2144a8f9cf.png)
   
 
 4. 配置XX-Net开机自动启动：  
   在路由器的管理界面里，「系统-启动项-本地启动脚本」的「exit 0」前面添加如下命令：
 
 ```
-/root/XX-Net/start set_iptables
+/root/XX-Net/start set_iptables br-lan
 nohup /root/XX-Net/start >/dev/null 2>&1 &
 ```
 然后 opkg install coreutils-nohup，以后 XX-net 就会跟随 OpenWrt/LEDE 一同启动。
