@@ -53,3 +53,6 @@ XX-Net运行后，会在右下角出现一个图标。
 
 ## 7. 使用Chrome浏览器插件切换代理
   [[安装和使用-SwitchyOmega]]
+
+## 8. Firefox 代理设置：
+  [[Firefox 手动设置代理]]
