@@ -50,7 +50,8 @@ https://www.google.com/ncr
 
 用浏览器通过GAE_Proxy代理访问 myid.appspot.com, 如果出现  
 ```
-GoAgent 服务端已经在 xxxxxxx 升级到 3.3.1 版本, 请更新您的客户端。
+GoAgent 服务端已经升级到 python3 版本。
+Version: 4.0.0
 ```
 这样的字眼，就说明部署成功，否则需要重新部署。  
 
