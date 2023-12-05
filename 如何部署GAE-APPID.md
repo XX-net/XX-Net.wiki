@@ -16,14 +16,15 @@
 
 
 
-- 4.初始化 gcloud
+- 4.登陆 gcloud
 
-打开命令提示符CMD，执行:  
-`gcloud init`
+打开命令提示符CMD，执行:   
+`gcloud auth login`  
 
-然后你会被要求登录、输入一大堆东西，包括项目名称、默认区域、用户体验改进计划……。区域默认7（us-central1便宜），当然你也可以试试47（香港）.
+`gcloud config set account ACCOUNT`  
+
   
-  如果需要切换项目：  
+切换项目：  
     `gcloud config set project PROJECT_name`
 
 
