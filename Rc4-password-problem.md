@@ -10,8 +10,7 @@
   第一次设置密码会增加出错的机会，可以先部署一次，成功了再设置密码。  
   现在GAE是收费的，记得要设置密码使用。  
 
-+ 部署方法：  
-  `cd XX-Net\code\default\gae_proxy\server\`  
-  `uploader.py <appids> [-debug] [-password rc4_password]`  
-
++ 设置方法：  
+  修改 XX-Net/code/default/gae_proxy/server/gae/main.py  
+  找到 __password__ 修改其值，然后进行部署
   
