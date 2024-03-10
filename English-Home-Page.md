@@ -37,6 +37,8 @@
 - Daily use failure
   - [[How to troubleshoot startup issues|How to get start error logEn]]
   - [[Troubleshooting Manual]]
+- How to report issue
+  - [[Collect log and report]]
 
 ## Other Documents：
 - [[Integrated XX-Nets project]]
