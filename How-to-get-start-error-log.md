@@ -17,7 +17,7 @@
 ### Mac和Linux平台  
   1. 打开命令行终端窗口  
   1. 切换到XX-Net目录  
-  1. 执行start.sh  
+  1. 执行start.sh -f  
 
 ### Windows系统其他解决办法      
 * 方法1 关闭xx-net, 任务栏右键"启动任务管理器"-找到pythonw.exe-结束进程.        
