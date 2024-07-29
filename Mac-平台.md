@@ -60,3 +60,6 @@ assertion failed [header->version <= kProjectSourceVersion]: runtime library is 
 
 ## 7. 使用Chrome浏览器插件方便切换代理
   [[安装和使用-SwitchyOmega]]
+
+## 8. 强制命令行工具使用代理：
+https://medium.com/@xiaoqinglin2018/mac-osx-%E4%BD%BF%E7%94%A8proxychains-ng-91ba61472fdf
