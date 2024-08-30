@@ -1,7 +1,8 @@
 
 Firefox 推荐使用 switchyomega  
 下载地址：  
-https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/ 
+https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/  
+https://addons.mozilla.org/en-US/firefox/addon/zeroomega/  
 
 安装后，点击右上方的环型图标，点击Options：  
 ![firefox_options](https://user-images.githubusercontent.com/19918787/209236744-051c88fc-0bfb-44e7-9ec3-c99220184e6c.png)
@@ -15,6 +16,7 @@ https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/
 
 
 ## firefox57+ 其他可用插件：
+* https://github.com/zero-peak/ZeroOmega  
 * https://addons.mozilla.org/zh-CN/firefox/addon/simpleproxy/  
 * https://addons.mozilla.org/zh-CN/firefox/addon/foxyproxy-basic/  
   
