@@ -11,9 +11,22 @@
   双击 start 启动  
 <img width="379" alt="Screenshot 2022-12-22 at 10 40 18 pm" src="https://user-images.githubusercontent.com/10395528/209105308-3dcff2bc-55af-4cfb-a3d5-385790bfcdfe.png">
 
-
 * 如果弹出管理员权限请求（用户账户控制），请允许。
 <img width="261" alt="Screenshot 2022-12-22 at 10 41 39 pm" src="https://user-images.githubusercontent.com/10395528/209105589-33f85548-56af-4665-8bab-7fc8073c6bbd.png">
+
+* 新版的Mac没有允许按钮, 这时请打开苹果系统的设置  
+![mac_setting](https://github.com/user-attachments/assets/0d62bdda-ed82-4ca9-a435-14c7e2c903ca)
+
+  在"隐私与安全性" 里, 打开允许 "AppStore和已知开发者"   
+![mac_privacy](https://github.com/user-attachments/assets/b2914b63-cfa7-4603-a8b6-0ee9fb642915)
+
+ 再次双击 start 启动, 弹出窗口点"完成"  
+![fb7da75df75a9d21912109b758e5f679](https://github.com/user-attachments/assets/c165f4ba-f171-4433-a0b2-a69ba5221af5)
+
+然后在"隐私与安全性"里,找到被拒绝的 start, 点右边的按钮 "仍要打开" 
+![open_anyway](https://github.com/user-attachments/assets/1ab0307d-0e8c-40ad-9467-951df7815d83)
+
+再次双击 start 启动就可以了
 
 ## 4. 登陆  
  输入用户名、密码登陆  
