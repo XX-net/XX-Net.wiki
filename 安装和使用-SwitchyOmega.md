@@ -1,4 +1,4 @@
-SwitchyOmega 是Chrome浏览器的代理切换插件。  
+SwitchyOmega-3-Zero 是Chrome浏览器的代理切换插件。  
 
 下面的安装步骤将告诉你，在你的网络还没有能力访问Chrome的网上运用商店的做法。
 
@@ -6,7 +6,8 @@ SwitchyOmega 是Chrome浏览器的代理切换插件。
 ### 直接从Chrome扩展市场安装
 如果已经翻墙，可以直接安装：  
 1. 打开Chrome；
-2. https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif
+2. 下载下面的新版本:    
+https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaopdmhkdmcofjmoldfiped  
 
 
 ### 开发者模式安装
