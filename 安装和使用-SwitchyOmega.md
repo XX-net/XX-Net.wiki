@@ -13,7 +13,7 @@ https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaop
 ### 开发者模式安装
   如果无法直接安装，可以按下面的步骤进行：
 1. XX-Net 目录下会有一个SwitchyOmega，里面有SwitchyOmega.zip  
-  如果没有，可以手动下载： https://github.com/XX-net/XX-Net/releases/download/5.1.1/SwitchyOmega.zip  
+  如果没有，可以手动下载： https://github.com/zero-peak/ZeroOmega/releases  
 2. 解压 SwitchyOmega.zip
 4. 打开Chrome，选择更多工具 -> 拓展程序
 5. 点击右上角的开发者模式，切换到打开状态
