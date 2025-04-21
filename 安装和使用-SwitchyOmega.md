@@ -11,10 +11,9 @@ https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaop
 
 
 ### 开发者模式安装
-  如果无法直接安装，可以按下面的步骤进行：
-1. XX-Net 目录下会有一个SwitchyOmega，里面有SwitchyOmega.zip  
-  如果没有，可以手动下载： https://github.com/zero-peak/ZeroOmega/releases  
-2. 解压 SwitchyOmega.zip
+  如果无法访问Google的插件平台直接安装，可以按下面的步骤进行： 
+1. 访问： https://github.com/zero-peak/ZeroOmega/releases  
+2. 下载保存 zeroomega-{版本号}.crx, 把扩展名改为.zip, 解压缩到一个新的目录 
 4. 打开Chrome，选择更多工具 -> 拓展程序
 5. 点击右上角的开发者模式，切换到打开状态
 6. 点击 “加载已解压扩展程序”，选择刚才解压后的目录  
@@ -30,7 +29,7 @@ https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaop
 
 ### 使用
 
-1. 在Chrome浏览器的工具栏中找到SwitchyOmega（一个圆环的图标）；
+1. 在Chrome浏览器的工具栏中找到SwitchyOmega 3 (ZeroOMega)（一个圆环的图标）；
 
 2. 点击下面的Smart-Rout 自动切换模式，或X-Tunnel强制代理，就可以使用了（一般选择自动切换模式）；
 <img width="245" alt="Screen Shot 2022-10-18 at 11 59 12 am" src="https://user-images.githubusercontent.com/10395528/196299151-3cf7a159-acdb-4444-aaca-520a0a4ce6f8.png">
