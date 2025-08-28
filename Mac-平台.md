@@ -34,7 +34,7 @@
 
 
 ## 5. 切换代理
-XX-Net运行后，会在右下角出现一个图标。  
+XX-Net运行后，会在上面的菜单栏出现一个图标。  
 左键单击这个图标会弹出浏览器配置界面，右键单击则会弹出常用功能菜单。<br>
 <img width="201" alt="Screenshot 2022-12-22 at 11 37 36 pm" src="https://user-images.githubusercontent.com/10395528/209116274-b26ae8d7-f34a-4fcf-b601-24f3a8efc25b.png">
 
